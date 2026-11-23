@@ -23,7 +23,7 @@
         "deploy": "bash scripts/deploy.sh"
     },
     "devDependencies": {
-        "@saolabs/builder": "https://github.com/saolabs/builder/archive/refs/tags/v1.3.3.tar.gz",
+        "@saolabs/builder": "^1.8.1",
         "@tailwindcss/vite": "^4.0.0",
         "concurrently": "^9.2.3",
         "laravel-vite-plugin": "^1.2.0",
@@ -33,7 +33,7 @@
         "@emnapi/wasi-threads": "^1.2.3"
     },
     "dependencies": {
-        "@saolabs/client": "https://github.com/saolabs/client/archive/refs/tags/v1.5.1.tar.gz",
+        "@saolabs/client": "^1.13.1",
         "axios": "^1.11.0"
     },
     "optionalDependencies": {

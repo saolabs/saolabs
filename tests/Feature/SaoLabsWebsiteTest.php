@@ -74,7 +74,7 @@ class SaoLabsWebsiteTest extends TestCase
     {
         foreach (['' => 'en', '/vn' => 'vi'] as $prefix => $locale) {
             $home = $this->get($prefix ?: '/')->assertOk();
-            foreach (['saola', 'gehihi', 'neverseo', 'crazify', 'buzz-messenger', 'activity-monitor-widget'] as $product) {
+            foreach (['lamson', 'saola', 'gehihi', 'neverseo', 'crazify', 'buzz-messenger', 'activity-monitor-widget'] as $product) {
                 $home->assertSee('href="'.$prefix.'/products/'.$product.'.html"', false);
                 $this->get($prefix.'/products/'.$product.'.html')->assertOk();
             }
@@ -92,6 +92,21 @@ class SaoLabsWebsiteTest extends TestCase
         $this->get('/vn/contact.html')->assertSee('tỉnh Phú Thọ, Việt Nam');
         $this->get('/products/missing.html')->assertNotFound();
         $this->get('/vn/products/missing.html')->assertNotFound();
+    }
+
+    public function test_lamson_is_presented_as_an_ai_workspace_platform_in_both_languages(): void
+    {
+        foreach (['' => 'en', '/vn' => 'vi'] as $prefix => $locale) {
+            $this->get($prefix.'/products/lamson.html')->assertOk()
+                ->assertSee(trans('site.products.lamson.pitch', [], $locale))
+                ->assertSee(trans('site.products.lamson.features.work.title', [], $locale))
+                ->assertSee('href="https://lamson.ai/agents/explore"', false)
+                ->assertSee('href="https://lamson.ai/"', false)
+                ->assertDontSee('site.products.lamson.');
+            $this->get($prefix.'/products.html')->assertOk()
+                ->assertSee('href="'.$prefix.'/products/lamson.html"', false)
+                ->assertSee(trans('site.products.lamson.pitch', [], $locale));
+        }
     }
 
     public function test_gehihi_is_presented_as_an_agent_platform_in_both_languages(): void

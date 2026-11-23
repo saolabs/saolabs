@@ -2,17 +2,21 @@
 
 return [
     'meta' => [
+        'lamson' => [
+            'title' => 'Lam Sơn AI (lamson.ai) — Trợ lý AI, Lamson Work & GenOffice | SaoLabs',
+            'description' => 'Lam Sơn AI là nền tảng trợ lý AI và không gian làm việc số đa ngành Lamson Work, tích hợp bộ văn phòng GenOffice, AI thiết kế luồng, Studio dựng web và bảo mật AI Server riêng.',
+        ],
         'gehihi' => [
             'title' => 'Gehihi — Tạo AI agent cho công việc của bạn | SaoLabs',
             'description' => 'Gehihi là hệ thống AI agent của SaoLabs: tạo agent không cần lập trình, thêm kỹ năng và tài liệu riêng, thiết lập quy trình, đặt lịch và theo dõi kết quả.',
         ],
         'home' => [
             'title' => 'SaoLabs — Hệ sinh thái phần mềm & Công cụ thông minh cho công việc',
-            'description' => 'SaoLabs phát triển Saola Framework, Gehihi, NeverSEO, Crazify và các tiện ích máy tính: hệ sinh thái phần mềm của SaoLabs cho phát triển web, AI và công việc hằng ngày.',
+            'description' => 'SaoLabs phát triển Lam Sơn AI, Saola Framework, Gehihi, NeverSEO, Crazify và các tiện ích máy tính: hệ sinh thái phần mềm của SaoLabs cho phát triển web, AI và công việc hằng ngày.',
         ],
         'products' => [
             'title' => 'Sản phẩm — Nền tảng web & Ứng dụng desktop | SaoLabs',
-            'description' => 'Khám phá các sản phẩm từ SaoLabs: Saola Framework, Gehihi, NeverSEO, Crazify, Buzz! Messenger và Activity Monitor Widget. Tìm công cụ phù hợp với công việc của bạn.',
+            'description' => 'Khám phá các sản phẩm từ SaoLabs: Lam Sơn AI, Saola Framework, Gehihi, NeverSEO, Crazify, Buzz! Messenger và Activity Monitor Widget. Tìm công cụ phù hợp với công việc của bạn.',
         ],
         'saola' => [
             'title' => 'Saola Framework — Phát triển Web SPA hiện đại trên nền Laravel | SaoLabs',
@@ -36,7 +40,7 @@ return [
         ],
         'about' => [
             'title' => 'Giới thiệu SaoLabs — Đội ngũ và câu chuyện sản phẩm',
-            'description' => 'Gặp gỡ đội ngũ phát triển Saola Framework, Gehihi và các sản phẩm của SaoLabs. Tìm hiểu hành trình, triết lý làm sản phẩm và tinh thần kỹ thuật tại SaoLabs.',
+            'description' => 'Gặp gỡ đội ngũ phát triển Lam Sơn AI, Saola Framework, Gehihi và các sản phẩm của SaoLabs. Tìm hiểu hành trình, triết lý làm sản phẩm và tinh thần kỹ thuật tại SaoLabs.',
         ],
         'contact' => [
             'title' => 'Liên hệ SaoLabs — Hỗ trợ kỹ thuật & Hợp tác phát triển',
@@ -133,7 +137,7 @@ return [
             'label' => 'Hệ sinh thái phần mềm & công nghệ AI',
             'title' => 'Tạo dựng nền tảng tốt,',
             'highlight' => 'để ý tưởng đi xa hơn.',
-            'description' => 'SaoLabs là nhóm phát triển phần mềm độc lập tại Việt Nam. Chúng tôi tạo nền tảng web, hệ thống AI agent, công cụ nội dung và tiện ích máy tính để hỗ trợ công việc hằng ngày.',
+            'description' => 'SaoLabs là nhóm phát triển phần mềm độc lập tại Việt Nam. Chúng tôi xây dựng Lam Sơn AI, nền tảng web Saola, hệ thống AI agent, công cụ nội dung và tiện ích máy tính cho công việc hằng ngày.',
             'actions' => [
                 'products' => 'Khám phá sản phẩm',
                 'about' => 'Giới thiệu',
@@ -141,9 +145,12 @@ return [
         ],
         'ecosystem' => [
             'tagline' => 'Nền tảng vững vàng, tiện ích mỗi ngày.',
-            'caption' => 'Phát triển web · AI agent · Nội dung và tìm kiếm · Nghiên cứu',
+            'caption' => 'Trợ lý AI & Work · Phát triển web · Nội dung · Nghiên cứu',
         ],
         'products' => [
+            'lamson' => [
+                'description' => 'Dành cho công việc chuyên môn đa ngành. Tích hợp Không gian làm việc Lamson Work, Kho trợ lý, AI thiết kế luồng, bộ văn phòng GenOffice, Studio dựng web và kết nối AI Server riêng bảo mật.',
+            ],
             'gehihi' => [
                 'description' => 'Dành cho người muốn dùng AI cho công việc hằng ngày. Tạo agent với kỹ năng, tài liệu riêng và quy trình có thể sử dụng lại hoặc đặt lịch.',
             ],
@@ -217,11 +224,11 @@ return [
             'description' => 'Những điều bạn có thể muốn biết về định hướng, sản phẩm và cách chúng tôi làm việc.',
             'organization' => [
                 'question' => 'SaoLabs là ai?',
-                'answer' => 'SaoLabs là một nhóm phát triển phần mềm độc lập tại Việt Nam. Chúng tôi dành thời gian xây dựng các nền tảng và công cụ phục vụ cho công việc hàng ngày — từ framework lập trình Saola, giải pháp nội dung NeverSEO, công cụ nghiên cứu Crazify cho đến các tiện ích desktop nhỏ gọn.',
+                'answer' => 'SaoLabs là một nhóm phát triển phần mềm độc lập tại Việt Nam. Chúng tôi dành thời gian xây dựng các nền tảng và công cụ phục vụ cho công việc hàng ngày — từ nền tảng trợ lý AI Lam Sơn AI, framework lập trình Saola, giải pháp nội dung NeverSEO, công cụ nghiên cứu Crazify cho đến các tiện ích desktop nhỏ gọn.',
             ],
             'products' => [
                 'question' => 'Các sản phẩm của SaoLabs hướng đến những ai?',
-                'answer' => 'Mỗi sản phẩm được thiết kế cho một nhu cầu rất cụ thể: Saola dành cho anh em lập trình viên muốn làm web SPA nhanh và chuẩn chỉnh trên Laravel; NeverSEO hỗ trợ người làm nội dung tối ưu bài viết cho cả Google lẫn công cụ tìm kiếm AI; Crazify giúp các bạn sáng lập bóc tách ý tưởng thành kế hoạch hành động. Gehihi giúp tạo AI agent với kỹ năng, tài liệu riêng và lịch chạy. Ngoài ra, Buzz! Messenger mang lại kỷ niệm chat Yahoo quen thuộc trên desktop, còn Activity Monitor Widget giúp theo dõi nhanh hiệu năng máy Mac.',
+                'answer' => 'Mỗi sản phẩm được thiết kế cho một nhu cầu rất cụ thể: Lam Sơn AI (lamson.ai) cung cấp trợ lý AI chuyên môn, không gian làm việc Lamson Work đa ngành, bộ văn phòng GenOffice, Studio dựng web và bảo mật AI Server riêng; Saola dành cho anh em lập trình viên muốn làm web SPA nhanh và chuẩn chỉnh trên Laravel; NeverSEO hỗ trợ người làm nội dung tối ưu bài viết cho cả Google lẫn công cụ tìm kiếm AI; Crazify giúp các bạn sáng lập bóc tách ý tưởng thành kế hoạch hành động. Gehihi giúp tạo AI agent với kỹ năng, tài liệu riêng và lịch chạy. Ngoài ra, Buzz! Messenger mang lại kỷ niệm chat Yahoo quen thuộc trên desktop, còn Activity Monitor Widget giúp theo dõi nhanh hiệu năng máy Mac.',
             ],
             'technology' => [
                 'question' => 'Vì sao Saola Framework lại phát triển xoay quanh Laravel?',
@@ -234,6 +241,70 @@ return [
         ],
     ],
     'products' => [
+        'lamson' => [
+            'category' => 'TRỢ LÝ AI & KHÔNG GIAN LÀM VIỆC',
+            'pitch' => 'Trợ lý AI thông minh cho mọi công việc chuyên môn.',
+            'description' => 'Lam Sơn AI (lamson.ai) tích hợp đồng bộ Không gian làm việc Lamson Work đa ngành, Kho trợ lý & AI thiết kế luồng, bộ văn phòng GenOffice, Studio dựng web và tùy chọn kết nối AI Server riêng bảo mật.',
+            'tags' => [
+                'work' => 'Lamson Work đa ngành',
+                'genoffice' => 'GenOffice & Studio',
+                'security' => 'AI Server riêng & MCP',
+            ],
+            'action' => 'Tìm hiểu Lam Sơn AI',
+            'launch' => 'Mở Lam Sơn AI',
+            'website' => 'Ghé thăm lamson.ai',
+            'preview' => [
+                'label' => 'Work & GenOffice',
+                'title' => 'Xử lý hồ sơ & Soạn tài liệu',
+                'description' => 'Đọc thư mục Work, tính toán chính xác và xuất kết quả kèm trích dẫn.',
+                'step1' => [
+                    'label' => 'Lamson Work',
+                    'title' => 'Đọc hồ sơ & OCR tiếng Việt',
+                ],
+                'step2' => [
+                    'label' => 'Công cụ xác định',
+                    'title' => 'Tính toán & Đối chiếu quy định',
+                ],
+                'step3' => [
+                    'label' => 'GenOffice',
+                    'title' => 'Xuất Word chuẩn NĐ 30 & Slide',
+                ],
+                'caption' => 'Quy trình khép kín trên Lam Sơn AI',
+            ],
+            'audience' => 'Dành cho cá nhân, đội nhóm và tổ chức xử lý tài liệu nghiệp vụ (Hành chính công, Kế toán, Marketing, Kỹ thuật, Nhân sự, Pháp lý) với nguồn gốc minh bạch và bảo mật dữ liệu cao.',
+            'features' => [
+                'work' => [
+                    'title' => 'Lamson Work đa ngành & File Lineage',
+                    'description' => 'Tổ chức tài liệu theo cây thư mục gắn nhãn nguồn gốc (File Lineage), tự động bóc tách số ký hiệu văn bản, hóa đơn, OCR tiếng Việt và trò chuyện với Trợ lý kèm trích dẫn bấm được tới từng trang/ô.',
+                ],
+                'genoffice' => [
+                    'title' => 'Bộ văn phòng GenOffice & Lamson Studio',
+                    'description' => 'Soạn thảo Word chuẩn thể thức Nghị định 30/2020/NĐ-CP, Bảng tính Univer đồng bộ hai chiều Google Sheets, dựng Slide 16:9, đọc PDF kèm OCR và dựng Landing Page hoặc Code tĩnh đa tệp ngay trên trình duyệt.',
+                ],
+                'security' => [
+                    'title' => 'Bảo mật dữ liệu, AI Server riêng & MCP',
+                    'description' => 'Mã hóa AES-256/TLS, cổng kiểm soát độ mật, tự động che thông tin cá nhân (PII Masking), hỗ trợ AI Server riêng (vLLM, Ollama, OpenAI-compatible), Luồng Model dự phòng và kết nối MCP/OAuth.',
+                ],
+            ],
+            'tools' => [
+                'title' => 'AI thiết kế luồng, Công cụ xác định & Tự động hóa',
+                'description' => 'Trình tạo trợ lý hỗ trợ chế độ Cơ bản và Nâng cao với AI thiết kế luồng từ mô tả tiếng Việt, tích hợp công cụ tính toán chính xác, đọc số thành chữ, tính ngày làm việc, nghiên cứu chuyên sâu có nguồn và đặt lịch Cron/Webhook.',
+            ],
+            'workflow' => [
+                'organize' => [
+                    'title' => '1. Tổ chức thư mục Work & chọn Trợ lý',
+                    'description' => 'Chọn gói nghiệp vụ phù hợp (Hành chính, Kế toán, Marketing, Kỹ thuật, Nhân sự), tải tài liệu lên để bóc tách thông tin tự động.',
+                ],
+                'process' => [
+                    'title' => '2. Xử lý hồ sơ & Biên tập trên GenOffice',
+                    'description' => 'Gọi trợ lý hoặc @kỹ năng để tính toán, đối chiếu và mở kết quả trực tiếp trên Word, Bảng tính Univer, Slide hoặc PDF.',
+                ],
+                'deliver' => [
+                    'title' => '3. Xuất bản qua Studio hoặc Đặt lịch tự động',
+                    'description' => 'Đồng bộ kết quả qua MCP/Google Sheets, dựng trang web trên Studio hoặc thiết lập lịch chạy tự động định kỳ.',
+                ],
+            ],
+        ],
         'gehihi' => [
             'category' => 'HỆ THỐNG AI AGENT',
             'pitch' => 'Tạo agent cho công việc của bạn.',
@@ -524,6 +595,9 @@ return [
             'description' => 'Từ nền tảng phát triển web, bộ giải pháp hỗ trợ nội dung và nghiên cứu, cho đến các tiện ích máy tính nhỏ gọn: hãy chọn công cụ phù hợp với bạn hoặc cùng khám phá mã nguồn với chúng tôi.',
         ],
         'guide' => [
+            'lamson' => [
+                'title' => 'Trợ lý AI & Không gian làm việc đa ngành',
+            ],
             'gehihi' => [
                 'title' => 'Tạo agent và tự động hóa công việc',
             ],
@@ -549,7 +623,7 @@ return [
         ],
         'story' => [
             'lead' => 'SaoLabs khởi đầu từ niềm vui giản dị của những người làm kỹ thuật: tự tay tạo ra những công cụ giúp công việc mỗi ngày trở nên nhẹ nhàng, hiệu quả và thú vị hơn.',
-            'description' => 'Mỗi sản phẩm tại SaoLabs đều bắt nguồn từ chính những khó khăn mà chúng tôi gặp phải trong quá trình làm nghề. Dù là Saola Framework, Gehihi, NeverSEO hay Crazify, chúng tôi luôn giữ trọn một nguyên tắc: phần mềm phải chạy tốt, code phải sạch, giao diện phải dễ dùng và giải quyết đúng điều người dùng cần.',
+            'description' => 'Mỗi sản phẩm tại SaoLabs đều bắt nguồn từ chính những khó khăn mà chúng tôi gặp phải trong quá trình làm nghề. Dù là Lam Sơn AI, Saola Framework, Gehihi, NeverSEO hay Crazify, chúng tôi luôn giữ trọn một nguyên tắc: phần mềm phải chạy tốt, code phải sạch, giao diện phải dễ dùng và giải quyết đúng điều người dùng cần.',
         ],
         'principles' => [
             'foundations' => 'Nền móng vững vàng, mã nguồn chỉn chu',

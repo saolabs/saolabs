@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 722" width="1024" height="722" fill="none">
+  <defs>
+    <!-- Khoảng hở trong suốt gọn quanh mặt trời -->
+    <mask id="sunCutout">
+      <rect width="1024" height="722" fill="white" />
+      <!-- Thân núi chính mở rộng (sườn phải thẳng, đỉnh bo đều với núi i) -->
+      <path
+        d="M413.1 150.1
+           C439.1 115.2, 477.7 114.5, 505 148.4
+           L848 575
+           L96 575
+           Z"
+        fill="black"
+        stroke="black"
+        stroke-width="16"
+        stroke-linejoin="round"
+      />
+      <!-- Núi chữ i xanh ngọc bên phải mở rộng -->
+      <path
+        d="M594.5 247
+           C618.5 201, 662.5 199, 692.5 241
+           L930.5 575
+           L856.5 575
+           Z"
+        fill="black"
+        stroke="black"
+        stroke-width="16"
+        stroke-linejoin="round"
+      />
+    </mask>
+  </defs>
+
+  <!-- 1. Mặt trời cam (thu nhỏ, dịch gần đỉnh chữ A hơn) -->
+  <circle cx="614" cy="168" r="64" fill="#FE6201" mask="url(#sunCutout)" />
+
+  <!-- 2. Núi chữ i xanh ngọc bên phải (khoảng hở 8px đều với chữ A và mặt trời) -->
+  <path
+    d="M594.5 247
+       C618.5 201, 662.5 199, 692.5 241
+       L930.5 575
+       L858.5 575
+       Z"
+    fill="#01A8E7"
+  />
+
+  <!-- 3. Khối núi chính (tối giản, không nét uốn bên trong) -->
+  <path
+    d="M413.1 150.1
+       C439.1 115.2, 477.7 114.5, 505 148.4
+       L848 575
+       L96 575
+       Z"
+    fill="#4988C0"
+  />
+</svg>

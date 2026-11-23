@@ -11,6 +11,7 @@ return [
         '' => 'index',
         'products' => 'products',
         'products/saola' => 'product-saola',
+        'products/lamson' => 'product-lamson',
         'products/gehihi' => 'product-gehihi',
         'products/neverseo' => 'product-neverseo',
         'products/crazify' => 'product-crazify',

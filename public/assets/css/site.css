@@ -748,11 +748,14 @@ summary:focus-visible { outline: 3px solid var(--site-primary); outline-offset: 
   .buzz-screen figcaption { padding-top: 20px; }
 }
 
-/* Gehihi joins the web product catalog. */
+/* Gehihi & Lamson AI in the web product catalog. */
 .tone-gehihi { background: #fff1ec; }
 .tone-gehihi .product-emblem, .tone-gehihi .node-icon { color: #ed6249; }
+.tone-lamson { background: #edf5fc; }
+.tone-lamson .product-emblem, .tone-lamson .node-icon { color: #4988c0; }
 .ecosystem-branches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .ecosystem-branches::before { left: 25%; right: 25%; }
+.ecosystem-branches .ecosystem-node:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .product-platforms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .gehihi-tools { padding-bottom: 45px; }
@@ -763,5 +766,6 @@ summary:focus-visible { outline: 3px solid var(--site-primary); outline-offset: 
 }
 @media (max-width: 767px) {
   .mini-grid.product-platforms, .guide-grid { grid-template-columns: 1fr; }
+  .ecosystem-branches .ecosystem-node:last-child:nth-child(odd) { grid-column: auto; }
   .gehihi-tools { padding-bottom: 30px; }
 }

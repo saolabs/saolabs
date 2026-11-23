@@ -2,17 +2,21 @@
 
 return [
     'meta' => [
+        'lamson' => [
+            'title' => 'Lamson AI (lamson.ai) — AI Assistants, Lamson Work & GenOffice | SaoLabs',
+            'description' => 'Lamson AI is an AI assistant platform and multi-industry digital workspace (Lamson Work) integrating the GenOffice suite, AI Flow Designer, Web Studio, and private AI Server security.',
+        ],
         'gehihi' => [
             'title' => 'Gehihi — Create AI Agents for Your Work | SaoLabs',
             'description' => 'Create AI agents without coding with Gehihi by SaoLabs. Combine reusable skills, private knowledge, multi-step workflows and schedules, and track results.',
         ],
         'home' => [
             'title' => 'SaoLabs — Software Foundations & Practical AI Ecosystem',
-            'description' => 'SaoLabs builds Saola Framework, Gehihi, NeverSEO, Crazify and desktop applications: web platforms, practical AI tools and useful desktop apps.',
+            'description' => 'SaoLabs builds Lamson AI, Saola Framework, Gehihi, NeverSEO, Crazify and desktop applications: web platforms, practical AI tools and useful desktop apps.',
         ],
         'products' => [
             'title' => 'Our Products — Web Platforms & Desktop Apps | SaoLabs',
-            'description' => 'Explore Saola, Gehihi, NeverSEO, Crazify, Buzz! Messenger and Activity Monitor Widget. Product details, GitHub repositories and direct desktop downloads.',
+            'description' => 'Explore Lamson AI, Saola, Gehihi, NeverSEO, Crazify, Buzz! Messenger and Activity Monitor Widget. Product details, GitHub repositories and direct desktop downloads.',
         ],
         'saola' => [
             'title' => 'Saola Framework — Modern Web SPA Platform on Laravel | SaoLabs',
@@ -36,7 +40,7 @@ return [
         ],
         'about' => [
             'title' => 'About SaoLabs — Our Story & Engineering Team',
-            'description' => 'Meet the builders behind Saola Framework, NeverSEO, and Crazify. Learn about our engineering philosophy, values, and practical approach to AI.',
+            'description' => 'Meet the builders behind Lamson AI, Saola Framework, Gehihi, NeverSEO, and Crazify. Learn about our engineering philosophy, values, and practical approach to AI.',
         ],
         'contact' => [
             'title' => 'Contact SaoLabs — Technical Support & Collaboration',
@@ -133,7 +137,7 @@ return [
             'label' => 'Software Ecosystem & Practical AI',
             'title' => 'Building foundations.',
             'highlight' => 'Bringing ideas to life.',
-            'description' => 'SaoLabs is an independent software team in Vietnam creating web platforms, AI agents, content tools and desktop applications for everyday work.',
+            'description' => 'SaoLabs is an independent software team in Vietnam creating Lamson AI, web platforms, AI agents, content tools and desktop applications for everyday work.',
             'actions' => [
                 'products' => 'Explore our products',
                 'about' => 'Meet SaoLabs',
@@ -141,9 +145,12 @@ return [
         ],
         'ecosystem' => [
             'tagline' => 'Software foundations. Everyday applications.',
-            'caption' => 'Web platforms · AI agents · Content & search · Research',
+            'caption' => 'AI & Work · Web platforms · Content & search · Research',
         ],
         'products' => [
+            'lamson' => [
+                'description' => 'For specialized multi-industry work. Combines Lamson Work workspaces, Assistant Store, AI Flow Designer, GenOffice suite, Web Studio, and private AI Server security.',
+            ],
             'gehihi' => [
                 'description' => 'For individuals and teams using AI in everyday work. Create agents with reusable skills, private knowledge and workflows you can run on demand or schedule.',
             ],
@@ -217,11 +224,11 @@ return [
             'description' => 'About our ecosystem, underlying technology, and working process.',
             'organization' => [
                 'question' => 'Who is SaoLabs?',
-                'answer' => 'SaoLabs is an independent software team based in Vietnam. We build an interconnected ecosystem including Saola Framework, NeverSEO, and Crazify, while exploring practical ways to integrate AI into real-world workflows.',
+                'answer' => 'SaoLabs is an independent software team based in Vietnam. We build an interconnected ecosystem including Lamson AI, Saola Framework, Gehihi, NeverSEO, and Crazify, while exploring practical ways to integrate AI into real-world workflows.',
             ],
             'products' => [
                 'question' => 'What problems do your products solve?',
-                'answer' => 'Each product has a distinct focus: Saola helps developers build fast, structured web SPAs on Laravel; NeverSEO systematizes organic search and AI visibility; and Crazify assists with research and turns open questions into concrete action plans. All share our focus on clean architecture and practical utility. Gehihi provides AI agents with skills, private knowledge and schedules. Buzz! Messenger brings classic desktop chat to Messenger; Activity Monitor Widget keeps Mac system metrics in view.',
+                'answer' => 'Each product has a distinct focus: Lamson AI (lamson.ai) delivers specialized AI assistants, multi-industry Lamson Work workspaces, GenOffice suite, Web Studio, and private AI Server security; Saola helps developers build fast, structured web SPAs on Laravel; NeverSEO systematizes organic search and AI visibility; and Crazify assists with research and turns open questions into concrete action plans. Gehihi provides AI agents with skills, private knowledge and schedules. Buzz! Messenger brings classic desktop chat to Messenger; Activity Monitor Widget keeps Mac system metrics in view.',
             ],
             'technology' => [
                 'question' => 'Why build on top of Laravel?',
@@ -234,6 +241,70 @@ return [
         ],
     ],
     'products' => [
+        'lamson' => [
+            'category' => 'AI ASSISTANTS & WORKSPACE',
+            'pitch' => 'Intelligent AI assistants for every specialized workflow.',
+            'description' => 'Lamson AI (lamson.ai) integrates multi-industry Lamson Work workspaces, Assistant Store & AI Flow Designer, the GenOffice suite, Web Studio, and optional private AI Server security.',
+            'tags' => [
+                'work' => 'Multi-industry Work',
+                'genoffice' => 'GenOffice & Studio',
+                'security' => 'Private AI Server & MCP',
+            ],
+            'action' => 'Explore Lamson AI',
+            'launch' => 'Open Lamson AI',
+            'website' => 'Visit lamson.ai',
+            'preview' => [
+                'label' => 'Work & GenOffice',
+                'title' => 'Dossier Processing & Drafting',
+                'description' => 'Read Work folders, run exact calculations, and export cited documents.',
+                'step1' => [
+                    'label' => 'Lamson Work',
+                    'title' => 'Read dossiers & run OCR',
+                ],
+                'step2' => [
+                    'label' => 'Deterministic Tools',
+                    'title' => 'Compute & verify compliance',
+                ],
+                'step3' => [
+                    'label' => 'GenOffice',
+                    'title' => 'Export formatted Word & Slides',
+                ],
+                'caption' => 'End-to-end workflow in Lamson AI',
+            ],
+            'audience' => 'For individuals, teams, and organizations handling specialized operational documents (Administration, Accounting, Marketing, Engineering, HR, Legal) with traceable lineage and strict data security.',
+            'features' => [
+                'work' => [
+                    'title' => 'Multi-Industry Lamson Work & File Lineage',
+                    'description' => 'Organize files in lineage-tracked folders, auto-extract document numbers and invoices with OCR, and chat with assistants using clickable page and cell citations.',
+                ],
+                'genoffice' => [
+                    'title' => 'GenOffice Suite & Lamson Studio',
+                    'description' => 'Edit formatted Word docs, Univer Spreadsheets with two-way Google Sheets sync, 16:9 Slides, and OCR PDFs, or build Landing Pages and multi-file web projects in Studio.',
+                ],
+                'security' => [
+                    'title' => 'Data Privacy, Private AI Server & MCP',
+                    'description' => 'AES-256/TLS encryption, sensitivity gates, automatic PII masking, private on-premise AI Server support (vLLM, Ollama, OpenAI-compatible), Model Flows fallback, and MCP/OAuth integrations.',
+                ],
+            ],
+            'tools' => [
+                'title' => 'AI Flow Designer, Deterministic Tools & Automation',
+                'description' => 'The Assistant Builder supports Basic and Advanced multi-step modes with AI Flow Designer, deterministic math and number-to-words tools, workday calculations, source-linked deep research, and Cron/Webhook schedules.',
+            ],
+            'workflow' => [
+                'organize' => [
+                    'title' => '1. Organize Work folders & choose an Assistant',
+                    'description' => 'Pick a domain preset (Admin, Accounting, Marketing, Engineering, HR) and upload files for automatic metadata extraction.',
+                ],
+                'process' => [
+                    'title' => '2. Process dossiers & refine in GenOffice',
+                    'description' => 'Call assistants or @skills to compute, cross-check, and open outputs directly in Word, Univer Sheets, Slides, or PDF.',
+                ],
+                'deliver' => [
+                    'title' => '3. Publish via Studio or schedule runs',
+                    'description' => 'Sync results via MCP/Google Sheets, publish web pages in Studio, or set recurring automated schedules.',
+                ],
+            ],
+        ],
         'gehihi' => [
             'category' => 'AI AGENT PLATFORM',
             'pitch' => 'Create agents for the way you work.',
@@ -524,6 +595,9 @@ return [
             'description' => 'Web platforms, practical AI tools and desktop applications: discover the SaoLabs products, explore their source and download the apps that fit your work.',
         ],
         'guide' => [
+            'lamson' => [
+                'title' => 'AI assistants & multi-industry workspaces',
+            ],
             'gehihi' => [
                 'title' => 'Create agents and automate routine work',
             ],
@@ -549,7 +623,7 @@ return [
         ],
         'story' => [
             'lead' => 'We are an independent software team based in Vietnam, united by a passion for building better ways for people to work alongside technology.',
-            'description' => 'At SaoLabs, we build our products directly from real-world engineering challenges. From Saola Framework and Gehihi to NeverSEO and Crazify, our guiding principle is simple: software should be practical, focused on real problems, clean in code, and straightforward to run.',
+            'description' => 'At SaoLabs, we build our products directly from real-world engineering challenges. From Lamson AI, Saola Framework, and Gehihi to NeverSEO and Crazify, our guiding principle is simple: software should be practical, focused on real problems, clean in code, and straightforward to run.',
         ],
         'principles' => [
             'foundations' => 'Solid foundations & clean code',
