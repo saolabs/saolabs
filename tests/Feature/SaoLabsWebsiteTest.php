@@ -103,6 +103,10 @@ class SaoLabsWebsiteTest extends TestCase
                 ->assertSee('href="https://lamson.ai/agents/explore"', false)
                 ->assertSee('href="https://lamson.ai/"', false)
                 ->assertDontSee('site.products.lamson.');
+            $this->get($prefix.'/products/saola.html')->assertOk()
+                ->assertSee('href="https://saola.saolabs.org/"', false)
+                ->assertSee('href="https://github.com/saolabs/saola"', false)
+                ->assertDontSee('site.products.saola.');
             $this->get($prefix.'/products.html')->assertOk()
                 ->assertSee('href="'.$prefix.'/products/lamson.html"', false)
                 ->assertSee(trans('site.products.lamson.pitch', [], $locale));

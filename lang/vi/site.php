@@ -451,6 +451,7 @@ return [
                 'modular' => 'Kiến trúc module hóa',
             ],
             'action' => 'Tìm hiểu Saola Framework',
+            'website' => 'Ghé thăm saola.saolabs.org',
             'preview' => [
                 'label' => 'Minh họa template .sao và cấu trúc module của Saola',
                 'caption' => 'Cú pháp template .sao và hệ thống module',

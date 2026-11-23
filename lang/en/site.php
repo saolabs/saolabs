@@ -451,6 +451,7 @@ return [
                 'modular' => 'Modular architecture',
             ],
             'action' => 'Explore Saola Framework',
+            'website' => 'Visit saola.saolabs.org',
             'preview' => [
                 'label' => 'Saola template syntax and module architecture preview',
                 'caption' => '.sao template syntax and modular structure',
