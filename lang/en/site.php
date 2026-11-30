@@ -38,6 +38,14 @@ return [
             'title' => 'Activity Monitor Widget — System Activity for macOS | SaoLabs',
             'description' => 'Monitor CPU, GPU, memory, disk, network, temperature, battery and storage with a native macOS menu-bar app and desktop widget. Download for Apple Silicon.',
         ],
+        'vn360plus' => [
+            'title' => 'VN 360plus — Personal Blog & Social Ecosystem | SaoLabs',
+            'description' => 'A personal blog and social network in the spirit of Yahoo! 360° and 360° Plus, built on Laravel 13 and Saola Framework with drag-and-drop portal layouts, 22 themes, and AST CSS Sandbox.',
+        ],
+        'retro' => [
+            'title' => 'Retro Browser (IE8 Theme) — Classic Desktop Browser | SaoLabs',
+            'description' => 'A desktop web browser recreating the Internet Explorer 8 on Windows XP interface, built with Tauri 2, Rust, TypeScript, and CSS using native OS WebViews.',
+        ],
         'about' => [
             'title' => 'About SaoLabs — Our Story & Engineering Team',
             'description' => 'Meet the builders behind Lamson AI, Saola Framework, Gehihi, NeverSEO, and Crazify. Learn about our engineering philosophy, values, and practical approach to AI.',
@@ -165,6 +173,9 @@ return [
             ],
             'crazify' => [
                 'description' => 'For founders and product teams. Explore market demand, validate assumptions with real data, and turn ideas into actionable roadmaps.',
+            ],
+            'vn360plus' => [
+                'description' => 'For bloggers and creative communities. Customize multi-column portals, 22 classic themes with safe CSS sandboxing, background music dock, and guestbooks.',
             ],
         ],
         'proof' => [
@@ -443,6 +454,105 @@ return [
                 'description' => 'Version 0.2.0 · macOS 14 or later · Apple Silicon (ARM64).',
             ],
         ],
+        'vn360plus' => [
+            'category' => 'PERSONAL BLOG & SOCIAL ECOSYSTEM',
+            'pitch' => 'Classic Yahoo! 360° spirit, engineered with modern Saola.',
+            'description' => 'A personal blog and social platform built on Laravel 13 and Saola Framework: 5 multi-column portal layouts with drag-and-drop modules, 22 visual themes, AST CSS Sandbox, persistent audio dock, Blast moods, guestbooks, and full ZIP export.',
+            'tags' => [
+                'portal' => 'Multi-column Portal',
+                'themes' => '22 Themes & CSS Sandbox',
+            ],
+            'action' => 'Explore VN 360plus',
+            'website' => 'Visit vn360plus.com',
+            'preview' => [
+                'label' => '360° Plus',
+                'title' => 'Your personal portal, safely customized',
+                'description' => 'Isolated blog canvas with drag-and-drop modules, custom themes, and social connections.',
+                'step1' => [
+                    'label' => 'Layout',
+                    'title' => '5 portal templates & custom modules',
+                ],
+                'step2' => [
+                    'label' => 'Themes',
+                    'title' => '22 themes + AST CSS Sandbox',
+                ],
+                'step3' => [
+                    'label' => 'Social',
+                    'title' => 'Blast, Guestbook & Audio Dock',
+                ],
+                'caption' => 'VN 360plus · Built on Saola Framework SSR + SPA.',
+            ],
+            'audience' => 'For bloggers and nostalgic web communities who miss owning and decorating their personal space.',
+            'features' => [
+                'portal' => [
+                    'title' => '5 portal layouts & drag-and-drop',
+                    'description' => 'Switch between 2-column and 3-column portal structures, drag modules into place, create up to 10 custom rich modules, and keep revision history.',
+                ],
+                'themes' => [
+                    'title' => '22 themes & AST CSS Sandbox',
+                    'description' => 'Customize colors, opacity, backgrounds, and cursors visually, or write custom CSS safely isolated via AST selector prefixing and @scope.',
+                ],
+                'social' => [
+                    'title' => 'Blast, Guestbook & Audio Dock',
+                    'description' => 'Share 6 Blast moods, receive private guestbook notes, play persistent background music across pages, and export your entire blog as a ZIP archive.',
+                ],
+            ],
+            'workflow' => [
+                'setup' => [
+                    'title' => 'Choose your portal layout',
+                    'description' => 'Pick one of five classic multi-column layouts and claim your custom /{slug} blog URL.',
+                ],
+                'customize' => [
+                    'title' => 'Style your canvas safely',
+                    'description' => 'Apply one of 22 built-in themes or fine-tune custom CSS inside the AST-verified sandbox.',
+                ],
+                'connect' => [
+                    'title' => 'Write, play & connect',
+                    'description' => 'Publish block-editor entries, update your Blast status, and welcome friends in your guestbook.',
+                ],
+            ],
+        ],
+        'retro' => [
+            'category' => 'CLASSIC DESKTOP BROWSER',
+            'pitch' => 'Internet Explorer 8 on Windows XP, powered by Tauri 2.',
+            'description' => 'A lightweight desktop browser recreating the classic Internet Explorer 8 toolbar, tabs, Quick Tabs, and Favorites experience on top of native OS WebViews (WKWebView, WebView2, WebKitGTK).',
+            'action' => 'Explore Retro Browser',
+            'preview' => [
+                'title' => 'Classic IE8 chrome, native OS rendering',
+                'description' => 'Tauri 2 + Rust + TypeScript bringing Windows XP nostalgia to modern desktops.',
+                'step1' => [
+                    'label' => 'Interface',
+                    'title' => 'IE8 window frame, toolbars & Quick Tabs',
+                ],
+                'step2' => [
+                    'label' => 'Engine',
+                    'title' => 'Native WKWebView, WebView2 & WebKitGTK',
+                ],
+                'step3' => [
+                    'label' => 'Utilities',
+                    'title' => 'Favorites, Zoom, Print & Google Search',
+                ],
+                'caption' => 'Retro Browser (IE8 theme) · macOS, Windows & Linux.',
+            ],
+            'audience' => 'For nostalgic web users and developers who want the classic IE8 desktop look backed by modern native WebViews.',
+            'features' => [
+                'chrome' => [
+                    'title' => 'Authentic IE8 & XP interface',
+                    'description' => 'Classic window chrome, navigation buttons, toggleable toolbars, adjustable UI scale, and context menus for tabs, Favorites, and pages.',
+                ],
+                'tabs' => [
+                    'title' => 'Multi-tab & Quick Tabs',
+                    'description' => 'Per-tab Back/Forward history, Reload/Stop, Quick Tabs overview, reopen recently closed tabs, and visited-address autocomplete.',
+                ],
+                'native' => [
+                    'title' => 'Cross-platform Tauri 2 core',
+                    'description' => 'Built with Rust and TypeScript using each OS\'s native WebView (WKWebView on macOS, WebView2 on Windows, WebKitGTK 4.1 on Linux).',
+                ],
+            ],
+            'downloads' => [
+                'description' => 'Version 0.1.0 · Choose your operating system for GitHub Releases (.dmg, .exe/.msi, .deb/.rpm/.AppImage).',
+            ],
+        ],
         'saola' => [
             'category' => 'WEB DEVELOPMENT PLATFORM',
             'pitch' => 'Build modern web SPAs on top of Laravel.',
@@ -612,6 +722,9 @@ return [
             ],
             'crazify' => [
                 'title' => 'Research & structure new ideas',
+            ],
+            'vn360plus' => [
+                'title' => 'Own & decorate a personal blog',
             ],
         ],
     ],

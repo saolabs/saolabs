@@ -38,6 +38,14 @@ return [
             'title' => 'Activity Monitor Widget — Tiện ích theo dõi hệ thống cho macOS | SaoLabs',
             'description' => 'Theo dõi CPU, GPU, RAM, ổ đĩa, mạng, nhiệt độ và pin trực tiếp trên thanh menu bar và widget màn hình Mac. Tối ưu riêng cho dòng máy Apple Silicon.',
         ],
+        'vn360plus' => [
+            'title' => 'VN 360plus — Hệ sinh thái Blog Cá nhân & Mạng xã hội | SaoLabs',
+            'description' => 'Ứng dụng web blog cá nhân & mạng xã hội phong cách Yahoo! 360° và 360° Plus trên Laravel 13 và Saola Framework: bố cục kéo thả 5 mẫu, 22 theme và AST CSS Sandbox.',
+        ],
+        'retro' => [
+            'title' => 'Retro Browser (Giao diện IE8) — Trình duyệt Desktop Cổ điển | SaoLabs',
+            'description' => 'Trình duyệt desktop mô phỏng giao diện Internet Explorer 8 trên Windows XP, dựng bằng Tauri 2, Rust, TypeScript và CSS với WebView gốc của hệ điều hành.',
+        ],
         'about' => [
             'title' => 'Giới thiệu SaoLabs — Đội ngũ và câu chuyện sản phẩm',
             'description' => 'Gặp gỡ đội ngũ phát triển Lam Sơn AI, Saola Framework, Gehihi và các sản phẩm của SaoLabs. Tìm hiểu hành trình, triết lý làm sản phẩm và tinh thần kỹ thuật tại SaoLabs.',
@@ -165,6 +173,9 @@ return [
             ],
             'crazify' => [
                 'description' => 'Dành cho nhà sáng lập và nhóm làm sản phẩm. Giúp bạn bóc tách vấn đề, đối chiếu dữ liệu thị trường và biến những suy nghĩ còn mơ hồ thành kế hoạch hành động từng bước rõ ràng.',
+            ],
+            'vn360plus' => [
+                'description' => 'Dành cho người viết blog và cộng đồng yêu nét web xưa. Tùy biến cổng thông tin đa cột, 22 theme cổ điển có CSS sandbox an toàn, nhạc nền bền vững và sổ lưu bút.',
             ],
         ],
         'proof' => [
@@ -443,6 +454,105 @@ return [
                 'description' => 'Phiên bản 0.2.0 · macOS 14 trở lên · Apple Silicon (ARM64).',
             ],
         ],
+        'vn360plus' => [
+            'category' => 'BLOG CÁ NHÂN & MẠNG XÃ HỘI',
+            'pitch' => 'Tinh thần Yahoo! 360° kinh điển, dựng trên nền Saola hiện đại.',
+            'description' => 'Nền tảng blog cá nhân & mạng xã hội trên Laravel 13 và Saola Framework: cổng thông tin đa cột 5 mẫu kéo thả, 22 theme trực quan, AST CSS Sandbox, trình phát nhạc nền bền vững, Blast 6 sắc thái, sổ lưu bút và xuất toàn bộ blog (.ZIP).',
+            'tags' => [
+                'portal' => 'Portal đa cột kéo thả',
+                'themes' => '22 Theme & CSS Sandbox',
+            ],
+            'action' => 'Khám phá VN 360plus',
+            'website' => 'Ghé thăm vn360plus.com',
+            'preview' => [
+                'label' => '360° Plus',
+                'title' => 'Ngôi nhà blog cá nhân, tùy biến an toàn',
+                'description' => 'Tách biệt lớp bảo vệ nền tảng với không gian trang trí blog của riêng bạn.',
+                'step1' => [
+                    'label' => 'Bố cục',
+                    'title' => '5 mẫu portal & module tự thiết kế',
+                ],
+                'step2' => [
+                    'label' => 'Giao diện',
+                    'title' => '22 theme + AST CSS Sandbox',
+                ],
+                'step3' => [
+                    'label' => 'Kết nối',
+                    'title' => 'Blast, Sổ lưu bút & Nhạc nền',
+                ],
+                'caption' => 'VN 360plus · Xây dựng trên Saola Framework SSR + SPA.',
+            ],
+            'audience' => 'Dành cho người viết blog và cộng đồng muốn tự tay bài trí góc nhỏ cá nhân trên web như thời Yahoo! 360°.',
+            'features' => [
+                'portal' => [
+                    'title' => 'Portal 5 mẫu & kéo thả bố trí',
+                    'description' => 'Chuyển đổi linh hoạt 5 cấu trúc 2–3 cột, kéo thả trực tiếp các module, tạo tối đa 10 module Tự Thiết Kế và lưu lịch sử hoàn tác.',
+                ],
+                'themes' => [
+                    'title' => '22 Theme & AST CSS Sandbox',
+                    'description' => 'Tùy chỉnh bảng màu, độ mờ, ảnh nền và con trỏ chuột trực quan, hoặc viết CSS riêng được cô lập an toàn bằng AST Prefixing + @scope.',
+                ],
+                'social' => [
+                    'title' => 'Blast, Sổ lưu bút & Nhạc nền',
+                    'description' => 'Đăng Blast 6 sắc thái, nhận lưu bút riêng tư, nghe nhạc nền xuyên suốt khi chuyển trang và xuất toàn bộ blog ra file .ZIP.',
+                ],
+            ],
+            'workflow' => [
+                'setup' => [
+                    'title' => 'Chọn bố cục cổng thông tin',
+                    'description' => 'Chọn một trong năm cấu trúc đa cột kinh điển và đặt đường dẫn blog /{slug} của riêng bạn.',
+                ],
+                'customize' => [
+                    'title' => 'Trang trí giao diện an toàn',
+                    'description' => 'Áp dụng 22 theme dựng sẵn hoặc tinh chỉnh CSS trong sandbox đã kiểm duyệt bằng AST.',
+                ],
+                'connect' => [
+                    'title' => 'Viết bài, nghe nhạc & kết nối',
+                    'description' => 'Soạn bài bằng BlockEditor, cập nhật trạng thái Blast và đón bạn bè ghé thăm sổ lưu bút.',
+                ],
+            ],
+        ],
+        'retro' => [
+            'category' => 'TRÌNH DUYỆT DESKTOP CỔ ĐIỂN',
+            'pitch' => 'Giao diện Internet Explorer 8 trên Windows XP, dựng bằng Tauri 2.',
+            'description' => 'Trình duyệt desktop gọn nhẹ tái hiện khung cửa sổ, thanh công cụ, thẻ, Quick Tabs và Favorites kinh điển của IE8 trên nền WebView gốc của từng hệ điều hành (WKWebView, WebView2, WebKitGTK).',
+            'action' => 'Khám phá Retro Browser',
+            'preview' => [
+                'title' => 'Giao diện IE8 kinh điển, lõi WebView gốc',
+                'description' => 'Tauri 2 + Rust + TypeScript mang nét hoài niệm Windows XP lên máy tính hiện đại.',
+                'step1' => [
+                    'label' => 'Giao diện',
+                    'title' => 'Khung cửa sổ IE8, thanh công cụ & Quick Tabs',
+                ],
+                'step2' => [
+                    'label' => 'Lõi hiển thị',
+                    'title' => 'WKWebView, WebView2 & WebKitGTK 4.1',
+                ],
+                'step3' => [
+                    'label' => 'Tiện ích',
+                    'title' => 'Favorites, Thu phóng, In & Tìm kiếm Google',
+                ],
+                'caption' => 'Retro Browser (IE8 theme) · macOS, Windows & Linux.',
+            ],
+            'audience' => 'Dành cho người dùng yêu thích giao diện Internet Explorer 8 / Windows XP nhưng cần tốc độ và độ ổn định của WebView hiện đại.',
+            'features' => [
+                'chrome' => [
+                    'title' => 'Giao diện IE8 & Windows XP chân thực',
+                    'description' => 'Đầy đủ khung cửa sổ, nút điều hướng, bật/tắt thanh công cụ, chỉnh cỡ giao diện và menu chuột phải cho thẻ, Favorites và trang web.',
+                ],
+                'tabs' => [
+                    'title' => 'Đa thẻ & Quick Tabs tiện lợi',
+                    'description' => 'Lưu lịch sử Back/Forward theo từng thẻ, Reload/Stop, xem nhanh Quick Tabs, mở lại thẻ vừa đóng và gợi ý địa chỉ đã truy cập.',
+                ],
+                'native' => [
+                    'title' => 'Đa nền tảng với Tauri 2 & Rust',
+                    'description' => 'Dựng bằng Tauri 2, Rust và TypeScript, sử dụng trực tiếp WebView gốc của hệ điều hành trên macOS, Windows và Linux.',
+                ],
+            ],
+            'downloads' => [
+                'description' => 'Phiên bản 0.1.0 · Chọn hệ điều hành để tải bộ cài từ GitHub Releases (.dmg, .exe/.msi, .deb/.rpm/.AppImage).',
+            ],
+        ],
         'saola' => [
             'category' => 'NỀN TẢNG PHÁT TRIỂN WEB',
             'pitch' => 'Phát triển ứng dụng Web SPA hiện đại, nhẹ nhàng trên nền Laravel.',
@@ -612,6 +722,9 @@ return [
             ],
             'crazify' => [
                 'title' => 'Nghiên cứu & Lên kế hoạch dự án',
+            ],
+            'vn360plus' => [
+                'title' => 'Sở hữu & Trang trí blog cá nhân',
             ],
         ],
     ],

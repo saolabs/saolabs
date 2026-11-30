@@ -74,7 +74,7 @@ class SaoLabsWebsiteTest extends TestCase
     {
         foreach (['' => 'en', '/vn' => 'vi'] as $prefix => $locale) {
             $home = $this->get($prefix ?: '/')->assertOk();
-            foreach (['lamson', 'saola', 'gehihi', 'neverseo', 'crazify', 'buzz-messenger', 'activity-monitor-widget'] as $product) {
+            foreach (['lamson', 'saola', 'gehihi', 'neverseo', 'crazify', 'vn360plus', 'buzz-messenger', 'activity-monitor-widget', 'retro-browser'] as $product) {
                 $home->assertSee('href="'.$prefix.'/products/'.$product.'.html"', false);
                 $this->get($prefix.'/products/'.$product.'.html')->assertOk();
             }
@@ -165,12 +165,13 @@ class SaoLabsWebsiteTest extends TestCase
             $this->assertCount(0, $xpath->query('//main//a[contains(@href,"raw.githubusercontent.com")]'));
             $this->assertStringNotContainsString('Intel', $xpath->query('//*[@id="downloads"]')->item(0)->textContent);
 
+            $retroRepository = 'https://github.com/saolabs/retro-browser';
             foreach ([$prefix ?: '/', $prefix.'/products.html'] as $path) {
                 $document->loadHTML($this->get($path)->assertOk()->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING);
                 $xpath = new \DOMXPath($document);
                 $actions = $xpath->query('//main//div[contains(@class,"desktop-actions")]/a[1]');
-                $this->assertCount(2, $actions);
-                foreach ([$buzzRepository, $widgetRepository] as $index => $repository) {
+                $this->assertCount(3, $actions);
+                foreach ([$buzzRepository, $widgetRepository, $retroRepository] as $index => $repository) {
                     $this->assertSame($repository, $actions->item($index)->getAttribute('href'));
                     $this->assertStringContainsString('btn-primary', $actions->item($index)->getAttribute('class'));
                 }

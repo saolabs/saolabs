@@ -690,8 +690,12 @@ summary:focus-visible { outline: 3px solid var(--site-primary); outline-offset: 
 /* Downloadable desktop products. */
 .tone-buzz { background: #f2ecfb; }
 .tone-activity { background: #eaf5f1; }
+.tone-vn360plus { background: #f1effb; }
+.tone-retro { background: #eaf2fb; }
 .tone-buzz .product-emblem { color: #8762b4; }
 .tone-activity .product-emblem { color: #508f7b; }
+.tone-vn360plus .product-emblem { color: #6c5ce7; }
+.tone-retro .product-emblem { color: #3b78b8; }
 .desktop-products { padding-top: 48px; }
 .desktop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .desktop-catalog { margin-top: 22px; }
