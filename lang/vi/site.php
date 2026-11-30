@@ -481,6 +481,7 @@ return [
                     'title' => 'Blast, Sổ lưu bút & Nhạc nền',
                 ],
                 'caption' => 'VN 360plus · Xây dựng trên Saola Framework SSR + SPA.',
+                'image_alt' => 'Trang chủ VN 360plus hiển thị blog nổi bật và giao diện Yahoo! 360° Plus cổ điển',
             ],
             'audience' => 'Dành cho người viết blog và cộng đồng muốn tự tay bài trí góc nhỏ cá nhân trên web như thời Yahoo! 360°.',
             'features' => [
@@ -533,6 +534,7 @@ return [
                     'title' => 'Favorites, Thu phóng, In & Tìm kiếm Google',
                 ],
                 'caption' => 'Retro Browser (IE8 theme) · macOS, Windows & Linux.',
+                'image_alt' => 'Cửa sổ Retro Browser mô phỏng giao diện Internet Explorer 8 trên Windows XP với thanh công cụ và thẻ',
             ],
             'audience' => 'Dành cho người dùng yêu thích giao diện Internet Explorer 8 / Windows XP nhưng cần tốc độ và độ ổn định của WebView hiện đại.',
             'features' => [

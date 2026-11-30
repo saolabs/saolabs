@@ -481,6 +481,7 @@ return [
                     'title' => 'Blast, Guestbook & Audio Dock',
                 ],
                 'caption' => 'VN 360plus · Built on Saola Framework SSR + SPA.',
+                'image_alt' => 'VN 360plus homepage showing featured blogs and classic Yahoo! 360° Plus portal layout',
             ],
             'audience' => 'For bloggers and nostalgic web communities who miss owning and decorating their personal space.',
             'features' => [
@@ -533,6 +534,7 @@ return [
                     'title' => 'Favorites, Zoom, Print & Google Search',
                 ],
                 'caption' => 'Retro Browser (IE8 theme) · macOS, Windows & Linux.',
+                'image_alt' => 'Retro Browser window showing classic Internet Explorer 8 on Windows XP toolbar, tabs, and start page',
             ],
             'audience' => 'For nostalgic web users and developers who want the classic IE8 desktop look backed by modern native WebViews.',
             'features' => [
