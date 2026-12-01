@@ -423,7 +423,7 @@ return [
                 ],
             ],
             'downloads' => [
-                'description' => 'Phiên bản 0.3.1 · Chọn hệ điều hành để xem bản phát hành và hướng dẫn cài đặt.',
+                'description' => 'Phiên bản 0.4.0 · Chọn hệ điều hành để xem bản phát hành và hướng dẫn cài đặt.',
             ],
         ],
         'activity' => [
