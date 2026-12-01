@@ -423,7 +423,7 @@ return [
                 ],
             ],
             'downloads' => [
-                'description' => 'Version 0.2.1 · Choose your operating system for releases and installation instructions.',
+                'description' => 'Version 0.3.1 · Choose your operating system for releases and installation instructions.',
             ],
         ],
         'activity' => [
