@@ -147,12 +147,12 @@ class SaoLabsWebsiteTest extends TestCase
             $xpath = new \DOMXPath($document);
             $this->assertSame($buzzRepository, $xpath->query('//main//div[contains(@class,"desktop-actions")]/a[1]')->item(0)->getAttribute('href'));
             $this->assertCount(6, $xpath->query('//*[@id="downloads"]//div[contains(concat(" ", normalize-space(@class), " "), " download-links ")]/a[@data-nav="false"]'));
-            $this->assertCount(2, $xpath->query('//*[@id="downloads"]//a[@href="'.$buzzRepository.'/releases/tag/v0.5.2"]'));
+            $this->assertCount(2, $xpath->query('//*[@id="downloads"]//a[@href="'.$buzzRepository.'/releases/tag/v0.5.3"]'));
             $this->assertCount(0, $xpath->query('//main//a[contains(@href,"releases/download/") and (contains(@href,".dmg") or contains(@href,".zip"))]'));
             foreach (['win-x64-setup.exe', 'win-x64-portable.exe', 'linux-x86_64.AppImage', 'linux-amd64.deb'] as $installer) {
-                $buzz->assertSee('href="'.$buzzRepository.'/releases/download/v0.5.2/buzz-messenger-0.5.2-'.$installer.'"', false);
+                $buzz->assertSee('href="'.$buzzRepository.'/releases/download/v0.5.3/buzz-messenger-0.5.3-'.$installer.'"', false);
             }
-            $buzz->assertSee('href="'.$buzzRepository.'/releases/download/v0.5.2/SHA256SUMS.txt"', false);
+            $buzz->assertSee('href="'.$buzzRepository.'/releases/download/v0.5.3/SHA256SUMS.txt"', false);
 
             $widget = $this->get($prefix.'/products/activity-monitor-widget.html')->assertOk()
                 ->assertSee('href="'.$widgetVersions.'"', false)
