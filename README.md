@@ -12,12 +12,15 @@ Tại SaoLabs, chúng tôi phát triển các sản phẩm bổ trợ lẫn nhau
 
 ## Hệ sinh thái sản phẩm
 
-- **Saola Framework** — Nền tảng full-stack xây dựng trên Laravel, kết hợp tốc độ tải trang tức thì của SSR và trải nghiệm SPA reactive mượt mà, giúp việc làm web hiện đại trở nên nhanh gọn và chuẩn mực.
+- **Lam Sơn AI** — Nền tảng trợ lý AI chuyên môn và không gian làm việc đa ngành Lamson Work, tích hợp bộ văn phòng GenOffice, AI thiết kế luồng, Studio dựng web và bảo mật AI Server riêng.
+- **Saola Framework** — Hệ sinh thái full-stack Web SPA dựa trên hợp đồng `RUNTIME_CONTRACT`: viết một nguồn `.sao` duy nhất, kết hợp tốc độ tải trang tức thì của SSR với trải nghiệm SPA Claim DOM Hydration mượt mà. Hiện có hai bản backend chính thức trên **Laravel PHP** và **Laravel for Rust** (`laravel-rust`), đồng thời sẵn sàng mở rộng sang **Go, Node.js** và các runtime khác. Xem chi tiết tại [`docs/MULTI_RUNTIME_ECOSYSTEM.md`](docs/MULTI_RUNTIME_ECOSYSTEM.md).
 - **Gehihi** — Hệ thống AI agent để tạo agent không cần lập trình, thêm kỹ năng và tài liệu riêng, thiết lập quy trình, đặt lịch và theo dõi kết quả. [Giới thiệu Gehihi](https://gehihi.vn/) · [Kho agent](https://app.gehihi.vn/ai/agents).
 - **NeverSEO** — Không gian làm việc chuyên sâu cho nội dung và SEO: từ nghiên cứu từ khóa, lập dàn ý, sản xuất bài viết chất lượng cho đến tự động xuất bản và theo dõi thứ hạng trên Google & công cụ tìm kiếm AI.
 - **Crazify** — Công cụ thông minh giúp bạn bóc tách bài toán, đối chiếu dữ liệu thực tế và biến những ý tưởng còn sơ khai thành kế hoạch hành động từng bước rõ ràng.
+- **VN 360plus** — Nền tảng blog cá nhân & mạng xã hội phong cách Yahoo! 360° / 360° Plus xây dựng trên Saola Framework (triển khai song hành trên cả bản Laravel PHP và Laravel Rust).
 - **Buzz! Messenger** — Ứng dụng chat desktop cho Facebook Messenger mang trọn vẹn phong cách Yahoo Messenger hoài niệm: danh sách bạn bè, trọn bộ emoticon kinh điển, tiếng BUZZ rung màn hình và gửi file tiện lợi.
 - **Activity Monitor Widget** — Tiện ích native (System Activity) dành riêng cho macOS, theo dõi nhanh CPU, GPU, RAM, nhiệt độ và pin ngay trên menu bar hoặc widget nổi trên màn hình.
+- **Retro Browser (IE8)** — Trình duyệt desktop mô phỏng giao diện Internet Explorer 8 trên Windows XP, dựng bằng Tauri 2, Rust và TypeScript với WebView gốc của từng hệ điều hành.
 
 Bên cạnh các sản phẩm cốt lõi, SaoLabs cũng nhận tư vấn, phát triển ứng dụng web theo yêu cầu và thiết kế giải pháp tự động hóa quy trình cho các cá nhân, đội ngũ và doanh nghiệp.
 
@@ -41,6 +44,6 @@ Chúng tôi luôn sẵn lòng trò chuyện, lắng nghe phản hồi về sản
 
 Bộ Saola đã nâng ngày 30/10/2026: Core 2.7.0, Compiler 3.0.0, Builder 1.3.3 và Client 1.5.1. Builder và Client dùng tag GitHub chính thức; các lockfile giữ phiên bản dùng để build. View dùng `trans('site.…')` cho bản dịch Laravel, tránh thay đổi ý nghĩa của `__()` trong Compiler 3.0.
 
-Website có sáu sản phẩm và hai ngôn ngữ: Saola Framework, Gehihi, NeverSEO, Crazify, Buzz! Messenger và Activity Monitor Widget. Trang Gehihi ở `/products/gehihi.html` và `/vn/products/gehihi.html`. Danh mục `config/site.php` là nguồn chung cho route và sitemap.
+Website có chín sản phẩm và hai ngôn ngữ: Lam Sơn AI, Saola Framework, Gehihi, NeverSEO, Crazify, VN 360plus, Buzz! Messenger, Activity Monitor Widget và Retro Browser. Danh mục `config/site.php` là nguồn chung cho route và sitemap; kiến trúc đa runtime của Saola xem thêm tại [`docs/MULTI_RUNTIME_ECOSYSTEM.md`](docs/MULTI_RUNTIME_ECOSYSTEM.md).
 
 Chạy `npm run build`, `php artisan test` và `npm run dist:static` trước khi triển khai. Tạo `.deploy.env` từ `.deploy.env.example` để cấu hình SSH; tệp này không được commit. `npm run deploy` yêu cầu cây làm việc sạch, lấy commit mới, build và test, sao lưu production, đồng bộ bản tĩnh và kiểm tra mọi URL trong sitemap. Cấu hình Nginx và HTTPS hiện có được giữ nguyên.

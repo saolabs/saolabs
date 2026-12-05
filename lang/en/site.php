@@ -19,8 +19,8 @@ return [
             'description' => 'Explore Lamson AI, Saola, Gehihi, NeverSEO, Crazify, Buzz! Messenger and Activity Monitor Widget. Product details, GitHub repositories and direct desktop downloads.',
         ],
         'saola' => [
-            'title' => 'Saola Framework — Modern Web SPA Platform on Laravel | SaoLabs',
-            'description' => 'A full-stack framework on Laravel: modular architecture, combining instant server rendering (SSR) and reactive SPA performance in one unified workflow.',
+            'title' => 'Saola Framework — Multi-Runtime Web SPA Ecosystem on Laravel PHP & Rust | SaoLabs',
+            'description' => 'A full-stack Web SPA ecosystem from a single .sao source, uniting instant SSR and reactive SPA hydration — available today on Laravel PHP and Laravel for Rust, and designed to extend to Go, Node.js, and beyond.',
         ],
         'neverseo' => [
             'title' => 'NeverSEO — Systematic Workflow for SEO & AI Search | SaoLabs',
@@ -166,7 +166,7 @@ return [
             'title' => 'Dedicated tools for real-world problems',
             'action' => 'Explore the ecosystem',
             'saola' => [
-                'description' => 'For web developers. A full-stack framework combining Laravel with reactive SPA speed and clean modular architecture.',
+                'description' => 'For web developers. Author views once in .sao and run on Laravel PHP or Laravel for Rust (extensible to Go and Node.js) with instant SSR + SPA speed.',
             ],
             'neverseo' => [
                 'description' => 'For content teams and website owners. Connect keyword research, content planning, automated publishing, and ranking tracking across Google and AI search engines.',
@@ -197,7 +197,7 @@ return [
             'description' => 'We balance disciplined software architecture, thoughtful user experience, and practical AI to make building and running products smooth and reliable.',
             'architecture' => [
                 'title' => 'Solid software architecture',
-                'description' => 'Web applications, administrative systems, and APIs built on Laravel. Clear modular architecture keeps codebases organized and maintainable as projects scale.',
+                'description' => 'Web applications, administrative systems, and APIs built on Laravel across PHP and Rust with explicit runtime contracts and modular boundaries that scale cleanly.',
             ],
             'ai' => [
                 'title' => 'Pragmatic, human-in-the-loop AI',
@@ -242,8 +242,8 @@ return [
                 'answer' => 'Each product has a distinct focus: Lamson AI (lamson.ai) delivers specialized AI assistants, multi-industry Lamson Work workspaces, GenOffice suite, Web Studio, and private AI Server security; Saola helps developers build fast, structured web SPAs on Laravel; NeverSEO systematizes organic search and AI visibility; and Crazify assists with research and turns open questions into concrete action plans. Gehihi provides AI agents with skills, private knowledge and schedules. Buzz! Messenger brings classic desktop chat to Messenger; Activity Monitor Widget keeps Mac system metrics in view.',
             ],
             'technology' => [
-                'question' => 'Why build on top of Laravel?',
-                'answer' => 'Laravel provides a mature, secure, and battle-tested backend foundation. Saola extends it with a modular architecture, shared SSR and reactive client views, and a modern TypeScript/Vite toolchain for a productive development experience.',
+                'question' => 'Why center Saola around Laravel (PHP & Rust) with a multi-runtime architecture?',
+                'answer' => 'Laravel provides a clear, productive backend model across both worlds: flexible PHP with a vast package ecosystem and high-performance single-binary Laravel for Rust. By decoupling .sao views and @saolabs/client through the language-agnostic RUNTIME_CONTRACT, Saola runs natively on both PHP and Rust today and can extend cleanly to Go, Node.js, and future backend runtimes without rewriting frontend views.',
             ],
             'contact' => [
                 'question' => 'How can we discuss projects or collaboration?',
@@ -457,7 +457,7 @@ return [
         'vn360plus' => [
             'category' => 'PERSONAL BLOG & SOCIAL ECOSYSTEM',
             'pitch' => 'Classic Yahoo! 360° spirit, engineered with modern Saola.',
-            'description' => 'A personal blog and social platform built on Laravel 13 and Saola Framework: 5 multi-column portal layouts with drag-and-drop modules, 22 visual themes, AST CSS Sandbox, persistent audio dock, Blast moods, guestbooks, and full ZIP export.',
+            'description' => 'A personal blog and social platform built on Saola Framework (running across both Laravel 13 PHP and Laravel for Rust editions): 5 multi-column portal layouts with drag-and-drop modules, 22 visual themes, AST CSS Sandbox, persistent audio dock, Blast moods, guestbooks, and full ZIP export.',
             'tags' => [
                 'portal' => 'Multi-column Portal',
                 'themes' => '22 Themes & CSS Sandbox',
@@ -556,32 +556,37 @@ return [
             ],
         ],
         'saola' => [
-            'category' => 'WEB DEVELOPMENT PLATFORM',
-            'pitch' => 'Build modern web SPAs on top of Laravel.',
-            'description' => 'A full-stack framework combining modular architecture, server-side rendering (SSR), and reactive client execution (SPA) in a cohesive, clean-code development workflow.',
+            'category' => 'MULTI-RUNTIME WEB PLATFORM',
+            'pitch' => 'One .sao view source across Laravel PHP, Laravel Rust, and beyond.',
+            'description' => 'A full-stack ecosystem uniting modular architecture, server-side rendering (SSR), and Claim DOM Hydration SPA performance — officially supported on both PHP and Rust backends, and ready to extend to Go and Node.js via a shared runtime contract.',
             'tags' => [
+                'runtimes' => 'Laravel PHP & Rust',
                 'modular' => 'Modular architecture',
             ],
             'action' => 'Explore Saola Framework',
             'website' => 'Visit saola.saolabs.org',
             'preview' => [
                 'label' => 'Saola template syntax and module architecture preview',
-                'caption' => '.sao template syntax and modular structure',
+                'caption' => '.sao template syntax and multi-runtime modular structure',
                 'modular' => 'Modular architecture',
             ],
-            'audience' => 'For web developers who want to build high-performance web apps, administrative panels, and APIs on Laravel without unnecessary complexity.',
+            'audience' => 'For web developers building modern SPAs, administrative panels, and APIs — move fast on Laravel PHP or ship a lean high-throughput binary on Laravel for Rust while keeping 100% of your .sao views unchanged.',
             'features' => [
                 'modular' => [
-                    'description' => 'Isolate business domains into autonomous modules, letting codebases grow cleanly without circular dependencies or architectural sprawl.',
+                    'description' => 'Isolate business domains and contexts (Web, Admin, API, Mobile) into autonomous modules so codebases grow cleanly without architectural sprawl.',
                 ],
                 'rendering' => [
-                    'title' => 'SSR + reactive SPA combination',
-                    'description' => 'Server-render the initial HTML for fast first paint and optimal SEO, then activate client reactivity for fluid single-page navigation.',
+                    'title' => 'SSR + Claim DOM Hydration SPA',
+                    'description' => 'Server-render initial HTML (via Blade on PHP or MiniJinja on Rust) for instant first paint and SEO, then let @saolabs/client claim the DOM in place for fluid SPA navigation.',
                 ],
                 'tooling' => [
-                    'title' => 'Integrated development toolchain',
-                    'description' => 'Author clean .sao component views with TypeScript support and fast Vite compilation, all designed around the Laravel ecosystem.',
+                    'title' => 'Multi-target compiler & modern toolchain',
+                    'description' => 'Author clean .sao component views with TypeScript; saola-compiler (rust-saoc) emits client views alongside target-specific SSR templates paired with Vite.',
                 ],
+            ],
+            'runtimes' => [
+                'title' => 'Official PHP & Rust Backends — Designed to Extend to Go, Node.js, and More',
+                'description' => 'Saola decouples .sao views and @saolabs/client from the host server language through an explicit RUNTIME_CONTRACT (hydration markers, { data, view, auth } JSON envelopes, multi-context routing, and SHA-256 scope_key RBAC). Alongside the Composer suite for Laravel PHP (saola/core, saola/compiler, saola/admin, saola/permission), Saola ships first-class Cargo crates for Laravel for Rust (saola-kit, saola-compiler, saola-admin, saola-permission) with database-level compatibility, paving a straightforward adapter path for Go, Node.js, and future runtimes.',
             ],
             'workflow' => [
                 'structure' => [

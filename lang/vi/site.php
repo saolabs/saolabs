@@ -19,8 +19,8 @@ return [
             'description' => 'Khám phá các sản phẩm từ SaoLabs: Lam Sơn AI, Saola Framework, Gehihi, NeverSEO, Crazify, Buzz! Messenger và Activity Monitor Widget. Tìm công cụ phù hợp với công việc của bạn.',
         ],
         'saola' => [
-            'title' => 'Saola Framework — Phát triển Web SPA hiện đại trên nền Laravel | SaoLabs',
-            'description' => 'Framework full-stack xây dựng trên Laravel: kiến trúc module hóa gọn gàng, kết hợp tốc độ tải trang SSR với trải nghiệm SPA reactive mượt mà trong cùng một mã nguồn.',
+            'title' => 'Saola Framework — Hệ sinh thái Web SPA Đa Runtime trên Laravel PHP & Rust | SaoLabs',
+            'description' => 'Hệ sinh thái full-stack Web SPA viết một nguồn .sao duy nhất, kết hợp tốc độ tải trang SSR và trải nghiệm SPA mượt mà — hiện có hai bản backend trên Laravel PHP và Laravel Rust, sẵn sàng mở rộng sang Go, Node.js.',
         ],
         'neverseo' => [
             'title' => 'NeverSEO — Quy trình làm việc thông suốt cho SEO & Tìm kiếm AI | SaoLabs',
@@ -166,7 +166,7 @@ return [
             'title' => 'Mỗi công cụ ra đời để giải quyết trọn vẹn một nhu cầu',
             'action' => 'Xem tất cả sản phẩm',
             'saola' => [
-                'description' => 'Dành cho lập trình viên web. Tận dụng trọn vẹn sức mạnh backend của Laravel, kết hợp giao diện SPA mượt mà và cấu trúc module hóa gọn gàng, dễ bảo trì.',
+                'description' => 'Dành cho lập trình viên web. Viết một nguồn giao diện .sao duy nhất, vận hành trên cả Laravel PHP lẫn Laravel Rust (sẵn sàng mở rộng sang Go, Node.js) với tốc độ SSR + SPA mượt mà.',
             ],
             'neverseo' => [
                 'description' => 'Dành cho người làm nội dung và quản trị web. Hỗ trợ từ khâu tìm ý tưởng từ khóa, lên dàn bài, viết bài chuẩn SEO cho đến tự động đăng tải và theo dõi thứ hạng trên cả Google lẫn công cụ tìm kiếm AI.',
@@ -197,7 +197,7 @@ return [
             'description' => 'Từ thiết kế kiến trúc hệ thống, tinh chỉnh giao diện cho đến ứng dụng AI — chúng tôi luôn cân nhắc kỹ lưỡng để mỗi tính năng đưa vào đều có lý do xác đáng và mang lại giá trị thật.',
             'architecture' => [
                 'title' => 'Nền móng hệ thống vững vàng',
-                'description' => 'Phát triển trên nền Laravel với tư duy module hoá rõ ràng. Hệ thống dễ dàng mở rộng, nâng cấp theo thời gian mà không bị rối rắm hay phụ thuộc chéo.',
+                'description' => 'Phát triển trên nền Laravel (cả bản PHP và Rust) với tư duy module hóa và hợp đồng runtime rõ ràng. Hệ thống dễ dàng mở rộng đa nền tảng mà không bị rối rắm hay phụ thuộc chéo.',
             ],
             'ai' => [
                 'title' => 'Ứng dụng AI thông minh, đúng chỗ',
@@ -242,8 +242,8 @@ return [
                 'answer' => 'Mỗi sản phẩm được thiết kế cho một nhu cầu rất cụ thể: Lam Sơn AI (lamson.ai) cung cấp trợ lý AI chuyên môn, không gian làm việc Lamson Work đa ngành, bộ văn phòng GenOffice, Studio dựng web và bảo mật AI Server riêng; Saola dành cho anh em lập trình viên muốn làm web SPA nhanh và chuẩn chỉnh trên Laravel; NeverSEO hỗ trợ người làm nội dung tối ưu bài viết cho cả Google lẫn công cụ tìm kiếm AI; Crazify giúp các bạn sáng lập bóc tách ý tưởng thành kế hoạch hành động. Gehihi giúp tạo AI agent với kỹ năng, tài liệu riêng và lịch chạy. Ngoài ra, Buzz! Messenger mang lại kỷ niệm chat Yahoo quen thuộc trên desktop, còn Activity Monitor Widget giúp theo dõi nhanh hiệu năng máy Mac.',
             ],
             'technology' => [
-                'question' => 'Vì sao Saola Framework lại phát triển xoay quanh Laravel?',
-                'answer' => 'Laravel vốn đã là một hệ sinh thái backend rất trưởng thành, an toàn và dễ chịu khi làm việc. Saola đóng vai trò hoàn thiện mảnh ghép còn lại: mang đến kiến trúc module rõ ràng, cơ chế render kết hợp SSR và SPA mượt mà, cùng môi trường TypeScript/Vite hiện đại để việc làm web full-stack trở nên nhẹ nhàng hơn bao giờ hết.',
+                'question' => 'Vì sao Saola Framework phát triển xoay quanh Laravel (PHP & Rust) và hướng tới đa runtime?',
+                'answer' => 'Laravel mang lại mô hình phát triển backend chuẩn mực, rõ ràng và giàu tính năng trên cả hai thế giới: bản PHP linh hoạt, giàu gói mở rộng và bản Laravel for Rust đóng gói một binary hiệu năng cao. Bằng cách tách giao diện .sao và @saolabs/client qua hợp đồng RUNTIME_CONTRACT độc lập ngôn ngữ, Saola hiện chạy trên cả PHP lẫn Rust và sẵn sàng mở rộng sang Go, Node.js hoặc các runtime khác mà không phải viết lại giao diện.',
             ],
             'contact' => [
                 'question' => 'Làm sao để liên hệ hay thảo luận về dự án cùng SaoLabs?',
@@ -457,7 +457,7 @@ return [
         'vn360plus' => [
             'category' => 'BLOG CÁ NHÂN & MẠNG XÃ HỘI',
             'pitch' => 'Tinh thần Yahoo! 360° kinh điển, dựng trên nền Saola hiện đại.',
-            'description' => 'Nền tảng blog cá nhân & mạng xã hội trên Laravel 13 và Saola Framework: cổng thông tin đa cột 5 mẫu kéo thả, 22 theme trực quan, AST CSS Sandbox, trình phát nhạc nền bền vững, Blast 6 sắc thái, sổ lưu bút và xuất toàn bộ blog (.ZIP).',
+            'description' => 'Nền tảng blog cá nhân & mạng xã hội xây dựng trên Saola Framework (có cả hai bản backend trên Laravel 13 PHP và Laravel for Rust): cổng thông tin đa cột 5 mẫu kéo thả, 22 theme trực quan, AST CSS Sandbox, trình phát nhạc nền bền vững, Blast 6 sắc thái, sổ lưu bút và xuất toàn bộ blog (.ZIP).',
             'tags' => [
                 'portal' => 'Portal đa cột kéo thả',
                 'themes' => '22 Theme & CSS Sandbox',
@@ -556,32 +556,37 @@ return [
             ],
         ],
         'saola' => [
-            'category' => 'NỀN TẢNG PHÁT TRIỂN WEB',
-            'pitch' => 'Phát triển ứng dụng Web SPA hiện đại, nhẹ nhàng trên nền Laravel.',
-            'description' => 'Framework full-stack kết hợp kiến trúc module hóa gọn gàng, khả năng tải trang tức thì của SSR và độ mượt mà của SPA — tất cả trong một quy trình phát triển nhất quán, code sạch và dễ bảo trì.',
+            'category' => 'NỀN TẢNG PHÁT TRIỂN WEB ĐA RUNTIME',
+            'pitch' => 'Một mã nguồn .sao, vận hành trên Laravel PHP, Laravel Rust và hơn thế nữa.',
+            'description' => 'Hệ sinh thái full-stack kết hợp kiến trúc module hóa gọn gàng, tốc độ tải trang tức thì của SSR và độ mượt mà của SPA Claim DOM Hydration — hiện có hai bản backend chính thức trên PHP và Rust, sẵn sàng mở rộng sang Go, Node.js qua hợp đồng runtime thống nhất.',
             'tags' => [
+                'runtimes' => 'Laravel PHP & Rust',
                 'modular' => 'Kiến trúc module hóa',
             ],
             'action' => 'Tìm hiểu Saola Framework',
             'website' => 'Ghé thăm saola.saolabs.org',
             'preview' => [
                 'label' => 'Minh họa template .sao và cấu trúc module của Saola',
-                'caption' => 'Cú pháp template .sao và hệ thống module',
+                'caption' => 'Cú pháp template .sao và hệ thống module đa runtime',
                 'modular' => 'Kiến trúc module hóa',
             ],
-            'audience' => 'Dành cho lập trình viên muốn làm web hiện đại, trang quản trị (Admin) và API hiệu năng cao cùng Laravel mà không muốn sa lầy vào những cấu hình phức tạp.',
+            'audience' => 'Dành cho lập trình viên muốn xây dựng web SPA, trang quản trị (Admin) và API chuẩn mực: khởi đầu cực nhanh trên Laravel PHP hoặc đóng gói một binary hiệu năng cao trên Laravel for Rust mà vẫn giữ nguyên 100% mã nguồn giao diện.',
             'features' => [
                 'modular' => [
-                    'description' => 'Chia nhỏ dự án theo từng module nghiệp vụ độc lập, giúp mã nguồn luôn ngăn nắp, dễ đọc và mở rộng thoải mái mà không lo phát sinh lỗi chồng chéo.',
+                    'description' => 'Chia nhỏ dự án theo từng module nghiệp vụ và context độc lập (Web, Admin, API, Mobile), giúp mã nguồn luôn ngăn nắp, dễ đọc và mở rộng thoải mái.',
                 ],
                 'rendering' => [
                     'title' => 'Tải trang tức thì cùng SSR, tương tác mượt mà như SPA',
-                    'description' => 'Server kết xuất HTML ban đầu giúp trang hiển thị ngay lập tức và tối ưu tuyệt đối cho SEO, sau đó phía client tự động chuyển sang cơ chế reactive để mọi thao tác tiếp theo đều mượt mà, không cần tải lại trang.',
+                    'description' => 'Server kết xuất HTML ban đầu (qua Blade trên PHP hoặc MiniJinja trên Rust) giúp trang hiển thị ngay lập tức và tối ưu SEO, sau đó @saolabs/client nhận lại DOM tại chỗ để mọi thao tác tiếp theo mượt mà không tải lại trang.',
                 ],
                 'tooling' => [
-                    'title' => 'Bộ công cụ làm việc liền mạch và hiện đại',
-                    'description' => 'Viết view trực quan với cú pháp .sao, hỗ trợ đầy đủ TypeScript, biên dịch siêu tốc cùng Vite và tận dụng trọn vẹn toàn bộ hệ sinh thái phong phú của Laravel.',
+                    'title' => 'Trình biên dịch đa đích & công cụ hiện đại',
+                    'description' => 'Viết view trực quan với cú pháp .sao và TypeScript; trình biên dịch saola-compiler (rust-saoc) xuất đồng thời mã client và template SSR cho từng nền tảng backend kết hợp cùng Vite.',
                 ],
+            ],
+            'runtimes' => [
+                'title' => 'Hai nền tảng Backend chính thức (PHP & Rust) — Mở rộng tự nhiên sang Go, Node.js',
+                'description' => 'Saola tách biệt hoàn toàn tầng giao diện .sao và @saolabs/client khỏi ngôn ngữ máy chủ thông qua đặc tả RUNTIME_CONTRACT (hydration markers, phong bì JSON { data, view, auth }, định tuyến đa context và phân quyền scope_key SHA-256). Bên cạnh bộ gói Composer trên Laravel PHP (saola/core, saola/compiler, saola/admin, saola/permission), Saola cung cấp trọn bộ crate trên Laravel for Rust (saola-kit, saola-compiler, saola-admin, saola-permission) tương thích trực tiếp cơ sở dữ liệu, đồng thời mở đường cho các adapter Go, Node.js trong tương lai.',
             ],
             'workflow' => [
                 'structure' => [
