@@ -77,9 +77,13 @@ export default defineBundle({
                 link.setAttribute('aria-current', current ? (target === 'products' ? 'true' : 'page') : 'false');
             }
             const canonical = origin + siteUrl(slug, locale);
+            const ogImage = `${origin}/assets/img/og/${locale}/${slug || 'index'}.png`;
             HeadService.setLink('canonical', canonical);
             HeadService.setMetaProperty('og:url', canonical);
             HeadService.setMetaProperty('og:locale', locales()[locale].og);
+            HeadService.setMetaProperty('og:image', ogImage);
+            HeadService.setMetaProperty('og:image:alt', document.title);
+            HeadService.setMeta('twitter:image', ogImage);
             for (const code of Object.keys(locales())) {
                 HeadService.setLink('alternate', origin + siteUrl(slug, code), { attrs: { hreflang: code } });
             }

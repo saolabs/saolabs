@@ -2,6 +2,8 @@
     $origin = rtrim(config('app.url'), '/');
     $locale = app()->getLocale();
     $slug = trim($__env->yieldContent('seo:path'), '/');
+    $ogSlug = $slug === '' ? 'index' : $slug;
+    $ogImage = $origin.'/assets/img/og/'.$locale.'/'.$ogSlug.'.png';
     $canonical = $origin.site_url($slug);
     $defaultPath = site_url($slug, \App\Support\Site::resolve('/')[0]);
     $organization = [
@@ -38,9 +40,14 @@
     <meta property="og:description" content="@yield('meta:description')">
     <meta property="og:url" content="{{ $canonical }}">
     <meta property="og:locale" content="{{ config('site.locales')[$locale]['og'] }}">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="@yield('meta:og:image', $ogImage)">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="@yield('meta:title')">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="@yield('meta:title')">
     <meta name="twitter:description" content="@yield('meta:description')">
+    <meta name="twitter:image" content="@yield('meta:twitter:image', $__env->yieldContent('meta:og:image', $ogImage))">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="preload" href="/assets/cartzilla/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/cartzilla/icons/cartzilla-icons.min.css">
