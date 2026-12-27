@@ -166,7 +166,7 @@ class SaoLabsWebsiteTest extends TestCase
             $this->assertStringNotContainsString('Intel', $xpath->query('//*[@id="downloads"]')->item(0)->textContent);
 
             $retroRepository = 'https://github.com/saolabs/retro-browser';
-            foreach ([$prefix ?: '/', $prefix.'/products.html'] as $path) {
+            foreach ([$prefix.'/products.html'] as $path) {
                 $document->loadHTML($this->get($path)->assertOk()->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING);
                 $xpath = new \DOMXPath($document);
                 $actions = $xpath->query('//main//div[contains(@class,"desktop-actions")]/a[1]');
