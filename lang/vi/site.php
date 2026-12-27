@@ -182,9 +182,9 @@ return [
             'label' => 'BẮT ĐẦU TỪ TRẢI NGHIỆM THẬT',
             'title' => 'Làm những công cụ mà chính chúng tôi',
             'subtitle' => 'cần dùng mỗi ngày.',
-            'description' => 'Saola Framework ra đời từ nhu cầu cốt lõi của chính đội ngũ: giữ kiến trúc sạch khi làm việc với AI Coding Agent và đưa một codebase duy nhất lên cả Web lẫn Native OS mà không phải gánh WebView nặng nề. Từ nền tảng đó, chúng tôi xây dựng Lam Sơn AI, NeverSEO, Crazify và VN 360plus cho công việc thực tế mỗi ngày.',
-            'action' => 'Khám phá Saola Framework',
-            'image_alt' => 'Minh họa Saola Framework biên dịch 1 codebase .sao ra 5 nền tảng Native',
+            'description' => 'Chúng tôi không tạo ra sản phẩm chỉ để chạy theo trào lưu. Saola ra đời để đưa một codebase duy nhất lên cả Web lẫn Native OS mà vẫn giữ kiến trúc sạch khi dùng AI Coding Agent. NeverSEO được dựng nên để bớt đi những thao tác thủ công khi làm nội dung. Còn Crazify là nơi chúng tôi tự kiểm chứng ý tưởng trước khi gõ dòng code đầu tiên.',
+            'action' => 'Khám phá NeverSEO',
+            'image_alt' => 'Giao diện quản lý dự án thực tế của NeverSEO',
         ],
         'showcase' => [
             'platforms' => [

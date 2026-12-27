@@ -182,9 +182,9 @@ return [
             'label' => 'FROM FOUNDATION TO PRODUCT',
             'title' => 'Born from',
             'subtitle' => 'real product work.',
-            'description' => 'Saola Framework was born from our own daily engineering needs: keeping architecture disciplined when working with AI Coding Agents and shipping one codebase to Web and Native OS without heavy WebViews. From that foundation, we build Lamson AI, NeverSEO, Crazify, and VN 360plus.',
-            'action' => 'Explore Saola Framework',
-            'image_alt' => 'Saola Framework compiling one .sao codebase to 5 native platforms',
+            'description' => 'Each product stems directly from challenges we faced ourselves: Saola ships one clean codebase across Web and Native OS for the AI Coding Agent era, NeverSEO systematizes content growth, and Crazify grounds decision-making in evidence.',
+            'action' => 'See NeverSEO in context',
+            'image_alt' => 'NeverSEO project workspace (Vietnamese interface)',
         ],
         'showcase' => [
             'platforms' => [
