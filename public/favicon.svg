@@ -3,8 +3,8 @@
   <desc id="desc">Biểu tượng SaoLabs</desc>
   <defs>
     <linearGradient id="saolabs-grad" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ff6b2b"/>
-      <stop offset="1" stop-color="#e03c00"/>
+      <stop offset="0" stop-color="#ff6b7d"/>
+      <stop offset="1" stop-color="#e11d48"/>
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="16" fill="url(#saolabs-grad)"/>
