@@ -52,7 +52,7 @@
     <link rel="preload" href="/assets/cartzilla/fonts/inter-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/cartzilla/icons/cartzilla-icons.min.css">
     <link rel="stylesheet" href="/assets/cartzilla/css/theme.min.css">
-    <link rel="stylesheet" href="/assets/css/site.css">
+    <link rel="stylesheet" href="/assets/css/site.css?v={{ @filemtime(public_path('assets/css/site.css')) ?: '20261227' }}">
     <script type="application/ld+json">{!! json_encode($organization, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) !!}</script>
     @include($__system__.'partials.assets')
     {!! $__helper->renderHeadAssets('css') !!}
