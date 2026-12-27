@@ -163,8 +163,9 @@ return [
                 'description' => 'Dành cho người muốn dùng AI cho công việc hằng ngày. Tạo agent với kỹ năng, tài liệu riêng và quy trình có thể sử dụng lại hoặc đặt lịch.',
             ],
             'label' => 'HỆ SINH THÁI SẢN PHẨM',
-            'title' => 'Mỗi công cụ ra đời để giải quyết trọn vẹn một nhu cầu',
+            'title' => 'Hai nền tảng cốt lõi, cùng nhiều công cụ chuyên biệt',
             'action' => 'Xem tất cả sản phẩm',
+            'more_label' => 'Xem thêm trong hệ sinh thái:',
             'saola' => [
                 'description' => 'Trái tim kỹ thuật của SaoLabs. Viết một mã nguồn .sao theo kiến trúc Module & Đa Context trên Laravel + Rust, biên dịch ra Web SSR+SPA 1.44ms và app Native thuần (SwiftUI, Jetpack Compose, WinUI 3, GTK 4) không WebView — có rust-saoc lint & sao-check kiểm soát code AI.',
             ],

@@ -787,6 +787,11 @@ summary:focus-visible { outline: 3px solid var(--site-primary); outline-offset: 
 .hero-visual-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
 .hero-visual-links a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(15, 23, 42, 0.08); font-size: 12px; font-weight: 600; color: var(--site-ink); text-decoration: none; transition: border-color .15s, color .15s; }
 .hero-visual-links a:hover { border-color: var(--site-primary); color: var(--site-primary); }
+.ecosystem-more { margin-top: 26px; padding: 20px 24px; border-radius: 18px; background: #fafbfc; border: 1px solid var(--site-line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.ecosystem-more-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.ecosystem-more-label { font-size: 13px; font-weight: 600; color: var(--site-muted); margin-right: 4px; }
+.ecosystem-more-links a { display: inline-flex; align-items: center; padding: 6px 13px; border-radius: 999px; background: #ffffff; border: 1px solid var(--site-line); font-size: 13px; font-weight: 500; color: var(--site-ink); text-decoration: none; transition: border-color .15s, color .15s; }
+.ecosystem-more-links a:hover { border-color: var(--site-primary); color: var(--site-primary); }
 @media (max-width: 767px) {
   .saola-showcase-grid { grid-template-columns: 1fr; gap: 30px; }
   .hero-visual-card { padding: 14px; border-radius: 18px; }

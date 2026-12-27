@@ -163,8 +163,9 @@ return [
                 'description' => 'For individuals and teams using AI in everyday work. Create agents with reusable skills, private knowledge and workflows you can run on demand or schedule.',
             ],
             'label' => 'OUR PRODUCTS',
-            'title' => 'Dedicated tools for real-world problems',
-            'action' => 'Explore the ecosystem',
+            'title' => 'Two core platforms, plus focused tools',
+            'action' => 'Explore all products',
+            'more_label' => 'More in the ecosystem:',
             'saola' => [
                 'description' => 'The engineering core of SaoLabs. Write one .sao codebase with Module & Multi-Context architecture on Laravel + Rust, compiling to 1.44ms Web SSR+SPA and true native apps (SwiftUI, Jetpack Compose, WinUI 3, GTK 4) with zero WebView — guarded by rust-saoc lint & sao-check.',
             ],
