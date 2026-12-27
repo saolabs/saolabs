@@ -8,8 +8,15 @@
         toggle.setAttribute('aria-expanded', 'false');
     };
 
+    const closeLanguage = () => {
+        document.querySelectorAll('.language-picker[open]').forEach((el) => el.removeAttribute('open'));
+    };
+
     document.addEventListener('click', (event) => {
         if (!(event.target instanceof Element)) return;
+        if (!event.target.closest('.language-picker')) {
+            closeLanguage();
+        }
         const toggle = event.target.closest('.menu-toggle');
         if (toggle) {
             const menu = document.getElementById('mobile-nav');
@@ -34,9 +41,12 @@
     });
 
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && document.querySelector('.menu-toggle')?.getAttribute('aria-expanded') === 'true') {
-            closeMenu();
-            document.querySelector('.menu-toggle')?.focus();
+        if (event.key === 'Escape') {
+            closeLanguage();
+            if (document.querySelector('.menu-toggle')?.getAttribute('aria-expanded') === 'true') {
+                closeMenu();
+                document.querySelector('.menu-toggle')?.focus();
+            }
         }
     });
 

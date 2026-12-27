@@ -33,7 +33,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--site-primary); 
 .desktop-nav { display: flex; gap: 27px; font-size: 14px; font-weight: 500; }
 .desktop-nav a { color: #454d5a; }
 .desktop-nav a:hover, .language-link:hover, .product-link:hover { color: var(--site-primary); }
-.header-actions { display: flex; align-items: center; gap: 24px; }
+.header-actions { display: none; align-items: center; gap: 24px; }
 .language-link { display: inline-flex; align-items: center; gap: 7px; color: #454d5a; font-size: 13px; white-space: nowrap; }
 .language-link i { font-size: 17px; }
 .header-contact { font-size: 13px; padding: 11px 19px; }
@@ -185,6 +185,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--site-primary); 
 }
 @media (max-width: 900px) {
   .desktop-nav, .header-contact { display: none; }
+  .header-actions { display: flex; }
   .menu-toggle { display: inline-flex; }
   .header-inner { min-height: 76px; }
   .topbar-inner { font-size: 11px; }
@@ -335,7 +336,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--site-primary); 
 }
 
 /* Multi-page information hierarchy: shared chrome, concise home, focused detail pages. */
-.desktop-nav { margin-left: auto; margin-right: 30px; align-items: center; }
+.desktop-nav { margin-left: auto; margin-right: 0; align-items: center; }
 .desktop-nav a:is([aria-current="page"], [aria-current="true"]) { color: var(--site-primary); }
 .desktop-nav .nav-contact { background: var(--site-primary); color: #fff; padding: 11px 20px; border-radius: 8px; }
 .desktop-nav .nav-contact:hover, .desktop-nav .nav-contact:is([aria-current="page"], [aria-current="true"]) { background: #dd4054; color: #fff; }

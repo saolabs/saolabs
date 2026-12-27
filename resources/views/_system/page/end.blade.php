@@ -48,7 +48,7 @@
          nếu thiếu view/viewId (→ CSR boot). Xem docs/HYDRATION.md §6. --}}
     {!! $__helper->renderSSRBoot($__VIEW_PATH__ ?? '', $__VIEW_ID__ ?? '') !!}
 
-    <script src="{{ asset('assets/js/site.js') }}"></script>
+    <script src="{{ asset('assets/js/site.js') }}?v={{ @filemtime(public_path('assets/js/site.js')) ?: '20261227' }}"></script>
     @include($__system__.'partials.scripts')
 
 </body>
