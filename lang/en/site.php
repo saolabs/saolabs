@@ -11,16 +11,16 @@ return [
             'description' => 'Create AI agents without coding with Gehihi by SaoLabs. Combine reusable skills, private knowledge, multi-step workflows and schedules, and track results.',
         ],
         'home' => [
-            'title' => 'SaoLabs — Software Foundations & Practical AI Ecosystem',
-            'description' => 'SaoLabs builds Lamson AI, Saola Framework, Gehihi, NeverSEO, Crazify and desktop applications: web platforms, practical AI tools and useful desktop apps.',
+            'title' => 'SaoLabs — Saola Framework Ecosystem & Practical AI Software',
+            'description' => 'SaoLabs builds the Saola Framework ecosystem (one .sao codebase compiled to 5 native platforms on Laravel + Rust, built for AI Coding Agents) alongside Lamson AI, Gehihi, NeverSEO, and Crazify.',
         ],
         'products' => [
-            'title' => 'Our Products — Web Platforms & Desktop Apps | SaoLabs',
-            'description' => 'Explore Lamson AI, Saola, Gehihi, NeverSEO, Crazify, Buzz! Messenger and Activity Monitor Widget. Product details, GitHub repositories and direct desktop downloads.',
+            'title' => 'Our Products — Saola Ecosystem, Native Apps & AI | SaoLabs',
+            'description' => 'Explore the SaoLabs ecosystem: Saola Framework (1 codebase, 5 native platforms), Lamson AI, Gehihi, NeverSEO, Crazify, VN 360plus, and desktop utilities.',
         ],
         'saola' => [
-            'title' => 'Saola Framework — Multi-Runtime Web SPA Ecosystem on Laravel PHP & Rust | SaoLabs',
-            'description' => 'A full-stack Web SPA ecosystem from a single .sao source, uniting instant SSR and reactive SPA hydration — available today on Laravel PHP and Laravel for Rust, and designed to extend to Go, Node.js, and beyond.',
+            'title' => 'Saola Framework — 1 .sao Codebase for 5 Native Platforms & AI Coding Agents | SaoLabs',
+            'description' => 'A full-stack ecosystem on Laravel + Rust: author views once in .sao and compile to 1.44ms Web SSR+SPA plus true native apps for Android, iOS, Windows, macOS & Linux — zero Electron, zero WebView.',
         ],
         'neverseo' => [
             'title' => 'NeverSEO — Systematic Workflow for SEO & AI Search | SaoLabs',
@@ -142,18 +142,18 @@ return [
             'title' => 'Small apps. A place on your desktop.',
         ],
         'hero' => [
-            'label' => 'Software Ecosystem & Practical AI',
-            'title' => 'Building foundations.',
-            'highlight' => 'Bringing ideas to life.',
-            'description' => 'SaoLabs is an independent software team in Vietnam creating Lamson AI, web platforms, AI agents, content tools and desktop applications for everyday work.',
+            'label' => 'Saola Ecosystem & Practical Software',
+            'title' => 'One disciplined codebase.',
+            'highlight' => 'Five native platforms.',
+            'description' => 'SaoLabs builds Saola Framework — a Laravel + Rust ecosystem compiling one .sao source to Web, Android, iOS, Windows, macOS & Linux with zero WebView, engineered for both developers and AI Coding Agents — alongside Lamson AI, Gehihi, NeverSEO, and Crazify.',
             'actions' => [
-                'products' => 'Explore our products',
+                'products' => 'Explore the ecosystem',
                 'about' => 'Meet SaoLabs',
             ],
         ],
         'ecosystem' => [
-            'tagline' => 'Software foundations. Everyday applications.',
-            'caption' => 'AI & Work · Web platforms · Content & search · Research',
+            'tagline' => 'One codebase. Five native platforms.',
+            'caption' => 'Saola Framework · Lamson AI · Gehihi · NeverSEO · Crazify',
         ],
         'products' => [
             'lamson' => [
@@ -166,7 +166,7 @@ return [
             'title' => 'Dedicated tools for real-world problems',
             'action' => 'Explore the ecosystem',
             'saola' => [
-                'description' => 'For web developers. Author views once in .sao and run on Laravel PHP or Laravel for Rust (extensible to Go and Node.js) with instant SSR + SPA speed.',
+                'description' => 'The engineering core of SaoLabs. Write one .sao codebase with Module & Multi-Context architecture on Laravel + Rust, compiling to 1.44ms Web SSR+SPA and true native apps (SwiftUI, Jetpack Compose, WinUI 3, GTK 4) with zero WebView — guarded by rust-saoc lint & sao-check.',
             ],
             'neverseo' => [
                 'description' => 'For content teams and website owners. Connect keyword research, content planning, automated publishing, and ranking tracking across Google and AI search engines.',
@@ -182,7 +182,7 @@ return [
             'label' => 'FROM FOUNDATION TO PRODUCT',
             'title' => 'Born from',
             'subtitle' => 'real product work.',
-            'description' => 'Each product stems directly from challenges we faced ourselves: Saola streamlines modern web development, NeverSEO systematizes content growth, and Crazify grounds decision-making in evidence.',
+            'description' => 'Saola Framework was born from our own daily engineering needs: keeping architecture disciplined when working with AI Coding Agents and shipping one codebase to Web and Native OS without heavy WebViews. From that foundation, we build Lamson AI, NeverSEO, Crazify, and VN 360plus.',
             'action' => 'See NeverSEO in context',
             'image_alt' => 'NeverSEO project workspace (Vietnamese interface)',
         ],
@@ -196,8 +196,8 @@ return [
             'title' => 'Engineering from foundation to full product',
             'description' => 'We balance disciplined software architecture, thoughtful user experience, and practical AI to make building and running products smooth and reliable.',
             'architecture' => [
-                'title' => 'Solid software architecture',
-                'description' => 'Web applications, administrative systems, and APIs built on Laravel across PHP and Rust with explicit runtime contracts and modular boundaries that scale cleanly.',
+                'title' => 'Saola Architecture: 1 Codebase, 5 Native Platforms',
+                'description' => 'Built on Laravel (Rust & PHP) with Module & Multi-Context boundaries and saola-compiler (rust-saoc): compiling one .sao source to 1.44ms Web SSR+SPA and true native UI without WebView, with sao-check verifying AI-generated code.',
             ],
             'ai' => [
                 'title' => 'Pragmatic, human-in-the-loop AI',
@@ -242,8 +242,8 @@ return [
                 'answer' => 'Each product has a distinct focus: Lamson AI (lamson.ai) delivers specialized AI assistants, multi-industry Lamson Work workspaces, GenOffice suite, Web Studio, and private AI Server security; Saola helps developers build fast, structured web SPAs on Laravel; NeverSEO systematizes organic search and AI visibility; and Crazify assists with research and turns open questions into concrete action plans. Gehihi provides AI agents with skills, private knowledge and schedules. Buzz! Messenger brings classic desktop chat to Messenger; Activity Monitor Widget keeps Mac system metrics in view.',
             ],
             'technology' => [
-                'question' => 'Why center Saola around Laravel (PHP & Rust) with a multi-runtime architecture?',
-                'answer' => 'Laravel provides a clear, productive backend model across both worlds: flexible PHP with a vast package ecosystem and high-performance single-binary Laravel for Rust. By decoupling .sao views and @saolabs/client through the language-agnostic RUNTIME_CONTRACT, Saola runs natively on both PHP and Rust today and can extend cleanly to Go, Node.js, and future backend runtimes without rewriting frontend views.',
+                'question' => 'Why does Saola pair Laravel & Rust to compile one codebase to 5 native platforms?',
+                'answer' => 'Saola combines Laravel’s structured architecture (Modules, Multi-Context isolation, mandatory named routes) with Rust’s speed and type safety. A single .sao source compiles via rust-saoc to 1.44ms Web SSR+SPA (MiniJinja / Blade + @saolabs/client) as well as true native UI for Android (Jetpack Compose), iOS/macOS (SwiftUI), Windows (WinUI 3), and Linux (GTK 4) — zero Electron, zero WebView. Meanwhile, rust-saoc lint and sao-check keep AI-generated code strictly verified.',
             ],
             'contact' => [
                 'question' => 'How can we discuss projects or collaboration?',
@@ -556,50 +556,50 @@ return [
             ],
         ],
         'saola' => [
-            'category' => 'MULTI-RUNTIME WEB PLATFORM',
-            'pitch' => 'One .sao view source across Laravel PHP, Laravel Rust, and beyond.',
-            'description' => 'A full-stack ecosystem uniting modular architecture, server-side rendering (SSR), and Claim DOM Hydration SPA performance — officially supported on both PHP and Rust backends, and ready to extend to Go and Node.js via a shared runtime contract.',
+            'category' => 'SAOLA FRAMEWORK & ECOSYSTEM',
+            'pitch' => 'One .sao codebase — compiled to 5 true native platforms.',
+            'description' => 'A full-stack ecosystem on Laravel + Rust: build once with Module & Multi-Context architecture to ship 1.44ms Web SSR+SPA alongside true native apps for Android, iOS, Windows, macOS & Linux — zero Electron, zero WebView, and AI Coding Agent ready.',
             'tags' => [
-                'runtimes' => 'Laravel PHP & Rust',
-                'modular' => 'Modular architecture',
+                'runtimes' => '5 Native Platforms',
+                'modular' => 'Modules & Multi-Context',
             ],
             'action' => 'Explore Saola Framework',
             'website' => 'Visit saola.saolabs.org',
             'preview' => [
-                'label' => 'Saola template syntax and module architecture preview',
-                'caption' => '.sao template syntax and multi-runtime modular structure',
-                'modular' => 'Modular architecture',
+                'label' => 'Saola template (.sao) and 5 native compile targets preview',
+                'caption' => 'Single .sao source · Modular architecture & 5 native targets',
+                'modular' => 'Cross-platform outputs',
             ],
-            'audience' => 'For web developers building modern SPAs, administrative panels, and APIs — move fast on Laravel PHP or ship a lean high-throughput binary on Laravel for Rust while keeping 100% of your .sao views unchanged.',
+            'audience' => 'For engineers and builders working with AI Coding Agents who want clear system architecture, clean Module & Multi-Context boundaries, and unified Web, Mobile, and Desktop native delivery from a single codebase.',
             'features' => [
                 'modular' => [
-                    'description' => 'Isolate business domains and contexts (Web, Admin, API, Mobile) into autonomous modules so codebases grow cleanly without architectural sprawl.',
+                    'description' => 'Organize projects into isolated business Modules and Contexts (Web, Admin, API, Native) with mandatory named routes so neither humans nor AI Agents break architectural boundaries.',
                 ],
                 'rendering' => [
-                    'title' => 'SSR + Claim DOM Hydration SPA',
-                    'description' => 'Server-render initial HTML (via Blade on PHP or MiniJinja on Rust) for instant first paint and SEO, then let @saolabs/client claim the DOM in place for fluid SPA navigation.',
+                    'title' => '1.44ms Web SSR+SPA & 4 Native OS Targets (Zero WebView)',
+                    'description' => 'On Web: instant SSR (MiniJinja / Blade) for SEO + @saolabs/client 1.44ms Claim DOM Hydration. On Mobile & Desktop: compile directly to SwiftUI, Jetpack Compose, WinUI 3, and GTK 4 via saola-native.',
                 ],
                 'tooling' => [
-                    'title' => 'Multi-target compiler & modern toolchain',
-                    'description' => 'Author clean .sao component views with TypeScript; saola-compiler (rust-saoc) emits client views alongside target-specific SSR templates paired with Vite.',
+                    'title' => 'Rust Compiler (rust-saoc) & sao-check for the AI Era',
+                    'description' => 'Strict SaolaScript type checking and static verification with rust-saoc lint and sao-check — giving you full confidence and control over code written by AI Coding Agents.',
                 ],
             ],
             'runtimes' => [
-                'title' => 'Official PHP & Rust Backends — Designed to Extend to Go, Node.js, and More',
-                'description' => 'Saola decouples .sao views and @saolabs/client from the host server language through an explicit RUNTIME_CONTRACT (hydration markers, { data, view, auth } JSON envelopes, multi-context routing, and SHA-256 scope_key RBAC). Alongside the Composer suite for Laravel PHP (saola/core, saola/compiler, saola/admin, saola/permission), Saola ships first-class Cargo crates for Laravel for Rust (saola-kit, saola-compiler, saola-admin, saola-permission) with database-level compatibility, paving a straightforward adapter path for Go, Node.js, and future runtimes.',
+                'title' => 'The Complete Saola Ecosystem: saola-kit, saola-ui & saola-native',
+                'description' => 'Saola cleanly decouples .sao views (and the cross-platform saola-ui component library) from server runtimes via RUNTIME_CONTRACT. On the backend, Laravel for Rust (saola-kit, saola-compiler, saola-native, saola-admin, saola-permission) compiles to a lean high-throughput binary while staying compatible with Laravel PHP and future runtimes.',
             ],
             'workflow' => [
                 'structure' => [
-                    'title' => '1. Define architecture',
-                    'description' => 'Organize application contexts (Web, Admin, API) and structure feature modules.',
+                    'title' => '1. Start in 3 minutes',
+                    'description' => 'Run laravel new my-app --rust, add saola-kit, and enable only what you need (e.g. saola:add web) without installing Xcode or Android SDK upfront.',
                 ],
                 'build' => [
-                    'title' => '2. Build views & logic',
-                    'description' => 'Write .sao component views, wired cleanly to Laravel controllers, routing, and data models.',
+                    'title' => '2. Author .sao & saola-ui modules',
+                    'description' => 'Declare typed props, state, and UI in .sao files, wired cleanly to named routes, controllers, and models.',
                 ],
                 'deliver' => [
-                    'title' => '3. Bundle & deploy',
-                    'description' => 'Compile client assets, optimize bundles, and deploy smoothly to any hosting environment.',
+                    'title' => '3. Verify & ship to 5 platforms',
+                    'description' => 'Run rust-saoc lint and sao-check to guard quality, then compile to Web SSR+SPA or native Android, iOS, Windows, macOS & Linux apps.',
                 ],
             ],
         ],
@@ -722,7 +722,7 @@ return [
             'label' => 'WHERE TO BEGIN',
             'title' => 'What are you looking to achieve?',
             'saola' => [
-                'title' => 'Build web applications',
+                'title' => 'Build cross-platform Web & Native apps',
             ],
             'neverseo' => [
                 'title' => 'Grow search & AI visibility',

@@ -23,17 +23,17 @@
         "deploy": "bash scripts/deploy.sh"
     },
     "devDependencies": {
+        "@emnapi/wasi-threads": "^1.2.3",
         "@saolabs/builder": "^1.8.1",
         "@tailwindcss/vite": "^4.0.0",
         "concurrently": "^9.2.3",
         "laravel-vite-plugin": "^1.2.0",
         "tailwindcss": "^4.0.0",
         "typescript": "^5.9.3",
-        "vite": "^6.4.0",
-        "@emnapi/wasi-threads": "^1.2.3"
+        "vite": "^6.4.0"
     },
     "dependencies": {
-        "@saolabs/client": "^1.13.1",
+        "@saolabs/client": "^1.14.0",
         "axios": "^1.11.0"
     },
     "optionalDependencies": {
