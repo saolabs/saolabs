@@ -11,8 +11,8 @@ return [
             'description' => 'Gehihi là hệ thống AI agent của SaoLabs: tạo agent không cần lập trình, thêm kỹ năng và tài liệu riêng, thiết lập quy trình, đặt lịch và theo dõi kết quả.',
         ],
         'home' => [
-            'title' => 'SaoLabs — Saola Framework Ecosystem & Phần mềm thực tiễn cho kỷ nguyên AI',
-            'description' => 'SaoLabs phát triển hệ sinh thái Saola Framework (1 codebase .sao biên dịch ra 5 nền tảng Native trên Laravel + Rust, tối ưu cho AI Coding Agent) cùng Lam Sơn AI, Gehihi, NeverSEO và Crazify.',
+            'title' => 'SaoLabs — Hệ sinh thái AI, Phần mềm & Saola Framework',
+            'description' => 'SaoLabs xây dựng phần mềm và công cụ AI thực tiễn: Saola Framework (1 mã nguồn 5 nền tảng Native), Lam Sơn AI, Gehihi, NeverSEO, Crazify và app desktop.',
         ],
         'products' => [
             'title' => 'Sản phẩm — Saola Ecosystem, Nền tảng Web, Native & AI | SaoLabs',
@@ -142,13 +142,13 @@ return [
             'title' => 'Những tiện ích nhỏ, niềm vui mỗi ngày',
         ],
         'hero' => [
-            'label' => 'Saola Ecosystem & Phần mềm thực tiễn',
-            'title' => 'Một codebase vững vàng,',
-            'highlight' => 'chạy trọn 5 nền tảng Native.',
-            'description' => 'SaoLabs phát triển Saola Framework — hệ sinh thái Laravel + Rust biên dịch một nguồn .sao duy nhất ra Web, Android, iOS, Windows, macOS & Linux không WebView, tối ưu cho cả lập trình viên lẫn AI Coding Agent — cùng Lam Sơn AI, Gehihi, NeverSEO và Crazify.',
+            'label' => 'Hệ sinh thái phần mềm & AI thực tiễn',
+            'title' => 'Phần mềm thực tiễn &',
+            'highlight' => 'hệ sinh thái AI cho công việc.',
+            'description' => 'SaoLabs là nhóm kỹ sư độc lập tại Việt Nam xây dựng bộ công cụ làm việc và lập trình trọn vẹn: nền tảng đa nền tảng Saola Framework, trợ lý Lam Sơn AI, AI agent Gehihi, giải pháp SEO NeverSEO và công cụ chiến lược Crazify.',
             'actions' => [
-                'products' => 'Khám phá hệ sinh thái',
-                'about' => 'Giới thiệu',
+                'products' => 'Khám phá sản phẩm',
+                'about' => 'Về SaoLabs',
             ],
         ],
         'ecosystem' => [

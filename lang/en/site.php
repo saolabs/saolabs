@@ -11,8 +11,8 @@ return [
             'description' => 'Create AI agents without coding with Gehihi by SaoLabs. Combine reusable skills, private knowledge, multi-step workflows and schedules, and track results.',
         ],
         'home' => [
-            'title' => 'SaoLabs — Saola Framework Ecosystem & Practical AI Software',
-            'description' => 'SaoLabs builds the Saola Framework ecosystem (one .sao codebase compiled to 5 native platforms on Laravel + Rust, built for AI Coding Agents) alongside Lamson AI, Gehihi, NeverSEO, and Crazify.',
+            'title' => 'SaoLabs — Practical AI Tools & Saola Framework',
+            'description' => 'SaoLabs builds practical AI tools and software foundations: Saola Framework (1 codebase, 5 native platforms), Lamson AI, Gehihi, NeverSEO, and Crazify.',
         ],
         'products' => [
             'title' => 'Our Products — Saola Ecosystem, Native Apps & AI | SaoLabs',
@@ -142,13 +142,13 @@ return [
             'title' => 'Small apps. A place on your desktop.',
         ],
         'hero' => [
-            'label' => 'Saola Ecosystem & Practical Software',
-            'title' => 'One disciplined codebase.',
-            'highlight' => 'Five native platforms.',
-            'description' => 'SaoLabs builds Saola Framework — a Laravel + Rust ecosystem compiling one .sao source to Web, Android, iOS, Windows, macOS & Linux with zero WebView, engineered for both developers and AI Coding Agents — alongside Lamson AI, Gehihi, NeverSEO, and Crazify.',
+            'label' => 'Practical Software & AI Ecosystem',
+            'title' => 'Practical software &',
+            'highlight' => 'AI tools built for real work.',
+            'description' => 'SaoLabs is an independent engineering team in Vietnam building focused software across three pillars: the 5-platform Saola Framework, Lamson AI & Gehihi agents, and NeverSEO & Crazify growth tools.',
             'actions' => [
-                'products' => 'Explore the ecosystem',
-                'about' => 'Meet SaoLabs',
+                'products' => 'Explore products',
+                'about' => 'About SaoLabs',
             ],
         ],
         'ecosystem' => [
