@@ -780,9 +780,12 @@ summary:focus-visible { outline: 3px solid var(--site-primary); outline-offset: 
 .saola-showcase-card figcaption { padding: 18px 4px 0; }
 .saola-showcase-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
 .saola-showcase-card figcaption p { color: var(--site-muted); font-size: 14px; line-height: 1.75; margin: 0; }
-.home-showcase { padding-top: 24px; padding-bottom: 16px; }
-.mini-product .mini-thumb { margin: 18px 0 6px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(15, 23, 42, 0.08); background: #ffffff; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.05); }
-.mini-product .mini-thumb img { display: block; width: 100%; aspect-ratio: 16 / 10; height: auto; object-fit: cover; object-position: top center; }
+.hero-visual-card { position: relative; border-radius: 24px; padding: 18px; background: linear-gradient(135deg,#f9f6fa,#fff1f3 68%,#fff5ed); border: 1px solid #f5e5e8; box-shadow: 0 18px 44px rgba(15, 23, 42, 0.06); }
+.hero-visual-card img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(15, 23, 42, 0.08); box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08); }
+.hero-visual-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
+.hero-visual-links a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.9); border: 1px solid rgba(15, 23, 42, 0.08); font-size: 12px; font-weight: 600; color: var(--site-ink); text-decoration: none; transition: border-color .15s, color .15s; }
+.hero-visual-links a:hover { border-color: var(--site-primary); color: var(--site-primary); }
 @media (max-width: 767px) {
   .saola-showcase-grid { grid-template-columns: 1fr; gap: 30px; }
+  .hero-visual-card { padding: 14px; border-radius: 18px; }
 }
