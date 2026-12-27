@@ -183,8 +183,20 @@ return [
             'title' => 'Born from',
             'subtitle' => 'real product work.',
             'description' => 'Saola Framework was born from our own daily engineering needs: keeping architecture disciplined when working with AI Coding Agents and shipping one codebase to Web and Native OS without heavy WebViews. From that foundation, we build Lamson AI, NeverSEO, Crazify, and VN 360plus.',
-            'action' => 'See NeverSEO in context',
-            'image_alt' => 'NeverSEO project workspace (Vietnamese interface)',
+            'action' => 'Explore Saola Framework',
+            'image_alt' => 'Saola Framework compiling one .sao codebase to 5 native platforms',
+        ],
+        'showcase' => [
+            'platforms' => [
+                'title' => '1 .sao Codebase → 5 Native Platforms',
+                'description' => 'From a single .sao view, rust-saoc emits 1.44ms Web SSR+SPA (MiniJinja/Blade) alongside true native UI for iOS/macOS (SwiftUI), Android (Jetpack Compose), Windows (WinUI 3), and Linux (GTK 4).',
+                'alt' => 'Saola Framework diagram compiling one .sao file to 5 native platforms',
+            ],
+            'architecture' => [
+                'title' => 'Modular Architecture & AI Coding Agent Guardrails',
+                'description' => 'Strict Module and Multi-Context isolation (Web, Admin, API, Native) paired with rust-saoc lint and sao-check to verify AI-generated code.',
+                'alt' => 'Saola AI Coding Agent guardrails with rust-saoc lint and sao-check',
+            ],
         ],
         'about' => [
             'label' => 'THE PEOPLE BEHIND THE PRODUCTS',

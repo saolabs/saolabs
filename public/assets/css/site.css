@@ -773,3 +773,14 @@ summary:focus-visible { outline: 3px solid var(--site-primary); outline-offset: 
   .ecosystem-branches .ecosystem-node:last-child:nth-child(odd) { grid-column: auto; }
   .gehihi-tools { padding-bottom: 30px; }
 }
+.saola-showcase-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; align-items: start; }
+.saola-showcase-card { margin: 0; }
+.saola-showcase-frame { padding: 18px; border-radius: 20px; background: #fafbfc; border: 1px solid var(--site-line); }
+.saola-showcase-frame img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08); }
+.saola-showcase-card figcaption { padding: 18px 4px 0; }
+.saola-showcase-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
+.saola-showcase-card figcaption p { color: var(--site-muted); font-size: 14px; line-height: 1.75; margin: 0; }
+.home-showcase { padding-top: 24px; padding-bottom: 16px; }
+@media (max-width: 767px) {
+  .saola-showcase-grid { grid-template-columns: 1fr; gap: 30px; }
+}

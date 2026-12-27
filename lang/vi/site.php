@@ -183,8 +183,20 @@ return [
             'title' => 'Làm những công cụ mà chính chúng tôi',
             'subtitle' => 'cần dùng mỗi ngày.',
             'description' => 'Saola Framework ra đời từ nhu cầu cốt lõi của chính đội ngũ: giữ kiến trúc sạch khi làm việc với AI Coding Agent và đưa một codebase duy nhất lên cả Web lẫn Native OS mà không phải gánh WebView nặng nề. Từ nền tảng đó, chúng tôi xây dựng Lam Sơn AI, NeverSEO, Crazify và VN 360plus cho công việc thực tế mỗi ngày.',
-            'action' => 'Khám phá NeverSEO',
-            'image_alt' => 'Giao diện quản lý dự án thực tế của NeverSEO',
+            'action' => 'Khám phá Saola Framework',
+            'image_alt' => 'Minh họa Saola Framework biên dịch 1 codebase .sao ra 5 nền tảng Native',
+        ],
+        'showcase' => [
+            'platforms' => [
+                'title' => '1 Codebase .sao → 5 Nền tảng Native',
+                'description' => 'Từ cùng một file .sao, trình biên dịch rust-saoc xuất ra Web SSR+SPA 1.44ms (MiniJinja/Blade) và giao diện Native thật cho iOS/macOS (SwiftUI), Android (Jetpack Compose), Windows (WinUI 3) và Linux (GTK 4).',
+                'alt' => 'Sơ đồ biên dịch Saola Framework từ một file .sao ra 5 nền tảng Native',
+            ],
+            'architecture' => [
+                'title' => 'Kiến trúc Module & Kiểm soát AI Coding Agent',
+                'description' => 'Tách biệt rành mạch Module và Đa Context (Web, Admin, API, Native) kèm rust-saoc lint và sao-check giúp kiểm soát chặt mã nguồn do AI viết.',
+                'alt' => 'Sơ đồ kiểm soát AI Coding Agent bằng rust-saoc lint và sao-check trên kiến trúc Module Saola',
+            ],
         ],
         'about' => [
             'label' => 'VỀ ĐỘI NGŨ',
