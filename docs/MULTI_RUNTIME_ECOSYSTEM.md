@@ -50,4 +50,4 @@ Một bản cài đặt Saola cho ngôn ngữ backend mới chỉ cần cung c�
 3. **Envelope & Boot Payload Responder**: Thương lượng nội dung theo request — trả tài liệu HTML SSR kèm `window.APP_CONFIGS` ở lần tải đầu, hoặc trả phong bì JSON `{ data, view, auth }` cho các lần chuyển trang SPA (`X-Saola-Client: 2`).
 4. **Adapter I18n, Settings & Permission tùy chọn**: Đọc từ điển `lang/<locale>.json` (hoặc DB), phát biến hệ thống `__site` và kiểm tra quyền theo chuẩn băm `scope_key` SHA-256 dùng chung.
 
-Nhờ vậy, các đội ngũ sản phẩm trong và ngoài SaoLabs có thể giữ nguyên một ngôn ngữ giao diện `.sao`, một chuẩn tổ chức dự án `resources/saola/{_app,web,admin,app,mobile}` và tự do chọn runtime backend (**PHP, Rust, Go, Node.js…**) phù hợp nhất với từng bài toán kỹ thuật.
+Nhờ vậy, các đội ngũ sản phẩm trong và ngoài SaoLabs có thể giữ nguyên một ngôn ngữ giao diện `.sao`, một chuẩn tổ chức dự án `resources/saola/{_common,web,admin,app,mobile}` và tự do chọn runtime backend (**PHP, Rust, Go, Node.js…**) phù hợp nhất với từng bài toán kỹ thuật.

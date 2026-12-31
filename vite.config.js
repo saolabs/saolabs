@@ -73,7 +73,7 @@ export default defineConfig({
         alias: {
             '@': path.resolve(__dirname, 'resources/js'),
             '@sao': path.resolve(__dirname, 'resources/saola'),
-            '@app': path.resolve(__dirname, 'resources/saola/_app'),
+            '@common': path.resolve(__dirname, 'resources/saola/_common'),
             '@web': path.resolve(__dirname, 'resources/saola/web'),
             '@admin': path.resolve(__dirname, 'resources/saola/admin'),
             '@compiled': path.resolve(__dirname, 'resources/js/saola'),

@@ -23,8 +23,8 @@
             "@sao/*": [
                 "resources/saola/*"
             ],
-            "@app/*": [
-                "resources/saola/_app/*"
+            "@common/*": [
+                "resources/saola/_common/*"
             ],
             "@admin/*": [
                 "resources/saola/admin/*"
